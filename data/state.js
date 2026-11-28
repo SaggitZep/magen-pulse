@@ -1,52 +1,421 @@
 window.MAGEN_STATE = {
   "schema_version": 4,
-  "mode": "degraded",
-  "generated_at": "2026-11-28T09:28:29.650020Z",
+  "mode": "live",
+  "generated_at": "2026-11-28T17:46:15.690820Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
-      "score": 0,
-      "low": 0,
-      "high": 22,
-      "confidence": 18,
-      "status": "לא זוהה אות חריג"
+      "score": 34,
+      "low": 21,
+      "high": 47,
+      "confidence": 66,
+      "status": "מוגבר"
     },
     "short": {
       "label": "6 שעות",
-      "score": 0,
-      "low": 0,
-      "high": 22,
-      "confidence": 18,
-      "status": "לא זוהה אות חריג"
+      "score": 34,
+      "low": 21,
+      "high": 47,
+      "confidence": 66,
+      "status": "מוגבר"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 0,
-      "low": 0,
-      "high": 22,
-      "confidence": 18,
-      "status": "לא זוהה אות חריג"
+      "score": 27,
+      "low": 14,
+      "high": 40,
+      "confidence": 66,
+      "status": "מוגבר"
     }
   },
   "coverage": {
-    "percent": 50,
-    "available": 1,
+    "percent": 100,
+    "available": 2,
     "expected": 2
   },
   "velocity": {
-    "level": "ירידה",
-    "points_60m": -3
+    "level": "זינוק חריג",
+    "points_60m": 34
   },
-  "changes": [],
-  "signals": [],
-  "history": [
+  "changes": [
     {
-      "timestamp": "2026-08-10T09:48:31.238945Z",
-      "immediate": 3,
-      "short": 10,
-      "extended": 17
+      "time": "17:15",
+      "text": "Pompeo says US Iran blockade will spark escalation with Israel , new US strikes",
+      "impact": "השפעה מיידית מחושבת: +15.9",
+      "direction": "up",
+      "source": "jpost.com",
+      "signal_id": "85f50668dfb5689e"
     },
+    {
+      "time": "17:15",
+      "text": "Iran spent decades developing nuke missiles that could hit Europe before America and Israel destroyed them",
+      "impact": "השפעה מיידית מחושבת: +13.9",
+      "direction": "up",
+      "source": "dailymail.com",
+      "signal_id": "211b75750057ac4f"
+    },
+    {
+      "time": "17:15",
+      "text": "Iran points to Europe war role after Italians killed in Kuwait strike | US - Israel war on Iran News",
+      "impact": "השפעה מיידית מחושבת: +12.0",
+      "direction": "up",
+      "source": "aljazeera.com",
+      "signal_id": "725348cef2034324"
+    },
+    {
+      "time": "18:45",
+      "text": "US forces repelled suspected  Iranian drone attack  at RAF base",
+      "impact": "השפעה מיידית מחושבת: +1.5",
+      "direction": "up",
+      "source": "newburytoday.co.uk",
+      "signal_id": "d6fb3420bcaf3f56"
+    }
+  ],
+  "signals": [
+    {
+      "id": "85f50668dfb5689e",
+      "name": "Pompeo says US Iran blockade will spark escalation with Israel , new US strikes",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "85f50668dfb5689e",
+      "strength": 0.5,
+      "reliability": 0.74,
+      "freshness": 0.487,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "jpost.com",
+      "url": "https://www.jpost.com/american-politics/article-916380",
+      "published_at": "2026-11-28T15:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 15.9,
+        "short": 12.4,
+        "extended": 5.2
+      }
+    },
+    {
+      "id": "211b75750057ac4f",
+      "name": "Iran spent decades developing nuke missiles that could hit Europe before America and Israel destroyed them",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "211b75750057ac4f",
+      "strength": 0.58,
+      "reliability": 0.56,
+      "freshness": 0.487,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "dailymail.com",
+      "url": "https://www.dailymail.com/snapchat/article-16328875/Iran-spent-decades-developing-nuke-missiles-hit-Europe-America-Israel-destroyed-them.html",
+      "published_at": "2026-11-28T15:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 13.9,
+        "short": 10.9,
+        "extended": 4.6
+      }
+    },
+    {
+      "id": "725348cef2034324",
+      "name": "Iran points to Europe war role after Italians killed in Kuwait strike | US - Israel war on Iran News",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "725348cef2034324",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.487,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike",
+      "published_at": "2026-11-28T15:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 12.0,
+        "short": 9.4,
+        "extended": 4.0
+      }
+    },
+    {
+      "id": "d6fb3420bcaf3f56",
+      "name": "US forces repelled suspected  Iranian drone attack  at RAF base",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "d6fb3420bcaf3f56",
+      "strength": 0.48,
+      "reliability": 0.56,
+      "freshness": 0.747,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "newburytoday.co.uk",
+      "url": "https://www.newburytoday.co.uk/national/us-forces-repelled-suspected-iranian-drone-attack-at-raf-base-174890/",
+      "published_at": "2026-11-28T16:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.5,
+        "short": 5.2,
+        "extended": 8.8
+      }
+    },
+    {
+      "id": "90a908cccf6a048d",
+      "name": "IDF on high alert for Iranian attack amid CENTCOM coordination",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "90a908cccf6a048d",
+      "strength": 0.4,
+      "reliability": 0.74,
+      "freshness": 0.487,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "jpost.com",
+      "url": "https://www.jpost.com/israel-news/defense-news/article-916381",
+      "published_at": "2026-11-28T15:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.1,
+        "short": 3.7,
+        "extended": 6.3
+      }
+    },
+    {
+      "id": "b9d21d036994eb41",
+      "name": "US forces believe Iran responsible for RAF Lakenheath attack",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "b9d21d036994eb41",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.561,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "eadt.co.uk",
+      "url": "https://www.eadt.co.uk/news/26771620.us-forces-believe-iran-responsible-raf-lakenheath-attack/",
+      "published_at": "2026-11-28T15:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.0,
+        "short": 3.2,
+        "extended": 5.5
+      }
+    },
+    {
+      "id": "1298092aeaf387fd",
+      "name": "Iran points to Europe war role after Italians killed in Kuwait strike - Dominican Republic Post – Caribbean News , Business , Travel & Culture",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "1298092aeaf387fd",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.523,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "dominicanrepublicpost.com",
+      "url": "https://dominicanrepublicpost.com/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike/",
+      "published_at": "2026-11-28T15:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.9,
+        "short": 3.0,
+        "extended": 5.2
+      }
+    },
+    {
+      "id": "b2d98cb020448c84",
+      "name": "US military fires on ship violating Iran blockade",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "b2d98cb020448c84",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.422,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "naharnet.com:443",
+      "url": "https://www.naharnet.com:443/stories/en/324079-us-military-fires-on-ship-violating-iran-blockade",
+      "published_at": "2026-11-28T14:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.7,
+        "short": 2.4,
+        "extended": 4.2
+      }
+    },
+    {
+      "id": "621dbef3714acf17",
+      "name": "Iran Launches $290 Billion Legal Campaign to Seek US Compensation for Decades of Alleged War Crimes",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "621dbef3714acf17",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.393,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "islamicinvitationturkey.com",
+      "url": "https://www.islamicinvitationturkey.com/iran-launches-290-billion-legal-campaign-to-seek-us-compensation-for-decades-of-alleged-war-crimes/",
+      "published_at": "2026-11-28T14:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.7,
+        "short": 2.3,
+        "extended": 3.9
+      }
+    },
+    {
+      "id": "2f9eafc04e758eb9",
+      "name": "Iran to bolster navy with advanced maritime defense systems : Defense minister",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "2f9eafc04e758eb9",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.393,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "islamicinvitationturkey.com",
+      "url": "https://www.islamicinvitationturkey.com/iran-to-bolster-navy-with-advanced-maritime-defense-systems-defense-minister/",
+      "published_at": "2026-11-28T14:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.7,
+        "short": 2.3,
+        "extended": 3.9
+      }
+    },
+    {
+      "id": "409b39328ee283f1",
+      "name": "Inghilterra , 6 droni sulla base united states di Lakenheath respinti ma mai ritrovati : Londra e Washington sospettano lIran – Notizie Geopolitiche",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "409b39328ee283f1",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.366,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "notiziegeopolitiche.net",
+      "url": "https://www.notiziegeopolitiche.net/inghilterra-6-droni-sulla-base-usa-di-lakenheath-respinti-ma-mai-ritrovati-londra-e-washington-sospettano-liran/",
+      "published_at": "2026-11-28T14:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.6,
+        "short": 2.1,
+        "extended": 3.6
+      }
+    }
+  ],
+  "history": [
     {
       "timestamp": "2026-08-10T10:55:00.886748Z",
       "immediate": 2,
@@ -6088,17 +6457,23 @@ window.MAGEN_STATE = {
       "immediate": 0,
       "short": 0,
       "extended": 0
+    },
+    {
+      "timestamp": "2026-11-28T17:46:15.690820Z",
+      "immediate": 34,
+      "short": 34,
+      "extended": 27
     }
   ],
   "health": {
-    "pipeline": "degraded",
-    "message": "מקור האיסוף הזמני לא ענה ואין אותות עדכניים להצגה.",
-    "last_success": "2026-11-28T01:37:49.624199Z",
+    "pipeline": "ok",
+    "message": "האיסוף הושלם והנתונים מוצגים.",
+    "last_success": "2026-11-28T17:46:15.690820Z",
     "sources": {
       "gdelt": {
-        "ok": false,
-        "error": "HTTP Error 429: Too Many Requests",
-        "carried_forward": 0
+        "ok": true,
+        "items": 116,
+        "relevant": 11
       },
       "manual": {
         "ok": true,
