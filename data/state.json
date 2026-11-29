@@ -1,52 +1,328 @@
 {
   "schema_version": 4,
-  "mode": "degraded",
-  "generated_at": "2026-11-28T23:01:24.794551Z",
+  "mode": "live",
+  "generated_at": "2026-11-29T03:41:37.035627Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
-      "score": 0,
+      "score": 4,
       "low": 0,
-      "high": 22,
-      "confidence": 18,
+      "high": 16,
+      "confidence": 72,
       "status": "לא זוהה אות חריג"
     },
     "short": {
       "label": "6 שעות",
-      "score": 0,
+      "score": 12,
       "low": 0,
-      "high": 22,
-      "confidence": 18,
-      "status": "לא זוהה אות חריג"
+      "high": 24,
+      "confidence": 72,
+      "status": "נמוך"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 0,
-      "low": 0,
-      "high": 22,
-      "confidence": 18,
-      "status": "לא זוהה אות חריג"
+      "score": 20,
+      "low": 8,
+      "high": 32,
+      "confidence": 72,
+      "status": "נמוך"
     }
   },
   "coverage": {
-    "percent": 50,
-    "available": 1,
+    "percent": 100,
+    "available": 2,
     "expected": 2
   },
   "velocity": {
-    "level": "ירידה",
-    "points_60m": -34
+    "level": "עלייה מתונה",
+    "points_60m": 4
   },
-  "changes": [],
-  "signals": [],
-  "history": [
+  "changes": [
     {
-      "timestamp": "2026-08-10T11:55:37.961836Z",
-      "immediate": 2,
-      "short": 6,
-      "extended": 10
+      "time": "05:30",
+      "text": "Iran used Musk Starlink to support attacks on US forces : Report",
+      "impact": "השפעה מיידית מחושבת: +1.6",
+      "direction": "up",
+      "source": "arabherald.com",
+      "signal_id": "2da751bc0e97eef2"
     },
+    {
+      "time": "05:30",
+      "text": "Iran used Musk Starlink to attack US forces",
+      "impact": "השפעה מיידית מחושבת: +1.6",
+      "direction": "up",
+      "source": "arabherald.com",
+      "signal_id": "24849bdf7a4ed3f7"
+    },
+    {
+      "time": "05:30",
+      "text": "Iran used Starlink in attacks on US , Washington Post",
+      "impact": "השפעה מיידית מחושבת: +1.6",
+      "direction": "up",
+      "source": "theadvocate.com.au",
+      "signal_id": "829553b52444d952"
+    },
+    {
+      "time": "05:30",
+      "text": "Iran used Elon Musk Starlink in attacks on US",
+      "impact": "השפעה מיידית מחושבת: +1.6",
+      "direction": "up",
+      "source": "rte.ie",
+      "signal_id": "d30bcd5cbf90db83"
+    }
+  ],
+  "signals": [
+    {
+      "id": "2da751bc0e97eef2",
+      "name": "Iran used Musk Starlink to support attacks on US forces : Report",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "2da751bc0e97eef2",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.946,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "arabherald.com",
+      "url": "http://www.arabherald.com/news/279471891/iran-used-musk-starlink-to-support-attacks-on-us-forces-report",
+      "published_at": "2026-11-29T03:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.6,
+        "short": 5.5,
+        "extended": 9.3
+      }
+    },
+    {
+      "id": "24849bdf7a4ed3f7",
+      "name": "Iran used Musk Starlink to attack US forces",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "24849bdf7a4ed3f7",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.946,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "arabherald.com",
+      "url": "http://www.arabherald.com/news/279471969/iran-used-musk-starlink-to-attack-us-forces-wapo",
+      "published_at": "2026-11-29T03:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.6,
+        "short": 5.5,
+        "extended": 9.3
+      }
+    },
+    {
+      "id": "829553b52444d952",
+      "name": "Iran used Starlink in attacks on US , Washington Post",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "829553b52444d952",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.946,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "theadvocate.com.au",
+      "url": "https://www.theadvocate.com.au/story/9399983/iran-used-starlink-in-attacks-on-us-washington-post/",
+      "published_at": "2026-11-29T03:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.6,
+        "short": 5.5,
+        "extended": 9.3
+      }
+    },
+    {
+      "id": "d30bcd5cbf90db83",
+      "name": "Iran used Elon Musk Starlink in attacks on US",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "d30bcd5cbf90db83",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.946,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "rte.ie",
+      "url": "https://www.rte.ie/news/2026/1129/1601026-iran-starlink/",
+      "published_at": "2026-11-29T03:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.6,
+        "short": 5.5,
+        "extended": 9.3
+      }
+    },
+    {
+      "id": "61dcc9d549a225ad",
+      "name": "Iran used SpaceX Starlink to command its forces and oversee drone attacks , report says",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "61dcc9d549a225ad",
+      "strength": 0.48,
+      "reliability": 0.56,
+      "freshness": 0.711,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "fortune.com",
+      "url": "https://fortune.com/2026/11/28/iran-spacex-starlink-drone-attacks-elon-musk-pentagon-lucas/",
+      "published_at": "2026-11-29T02:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.5,
+        "short": 4.9,
+        "extended": 8.4
+      }
+    },
+    {
+      "id": "6b9ef33b1a3cb2fc",
+      "name": "Musk Starlink allegedly helped Iran coordinate drone attacks on US forces : Report",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "6b9ef33b1a3cb2fc",
+      "strength": 0.48,
+      "reliability": 0.56,
+      "freshness": 0.574,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "timesofindia.indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/world/middle-east/musks-starlink-allegedly-helped-iran-coordinate-drone-attacks-on-us-forces-report/articleshow/136258102.cms",
+      "published_at": "2026-11-29T01:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.2,
+        "short": 4.0,
+        "extended": 6.8
+      }
+    },
+    {
+      "id": "51321a0f6cda559c",
+      "name": "Musk furious as Iran and Russia exploit Starlink to attack US and Ukrainian forces , fires at least two executives",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "51321a0f6cda559c",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.711,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "dailymail.com",
+      "url": "https://www.dailymail.com/news/article-16329753/Musk-furious-Iran-Russia-exploit-Starlink.html",
+      "published_at": "2026-11-29T02:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.2,
+        "short": 4.1,
+        "extended": 7.0
+      }
+    },
+    {
+      "id": "3077c1ce68da30ca",
+      "name": "Iran used Musk Starlink system in attacks on US forces , report says",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "3077c1ce68da30ca",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.711,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "middleeasteye.net",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-used-musks-starlink-system-attacks-us-forces-report-says",
+      "published_at": "2026-11-29T02:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.2,
+        "short": 4.1,
+        "extended": 7.0
+      }
+    }
+  ],
+  "history": [
     {
       "timestamp": "2026-08-10T13:36:32.331513Z",
       "immediate": 2,
@@ -6088,17 +6364,23 @@
       "immediate": 0,
       "short": 0,
       "extended": 0
+    },
+    {
+      "timestamp": "2026-11-29T03:41:37.035627Z",
+      "immediate": 4,
+      "short": 12,
+      "extended": 20
     }
   ],
   "health": {
-    "pipeline": "degraded",
-    "message": "מקור האיסוף הזמני לא ענה ואין אותות עדכניים להצגה.",
-    "last_success": "2026-11-28T17:46:15.690820Z",
+    "pipeline": "ok",
+    "message": "האיסוף הושלם והנתונים מוצגים.",
+    "last_success": "2026-11-29T03:41:37.035627Z",
     "sources": {
       "gdelt": {
-        "ok": false,
-        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
-        "carried_forward": 0
+        "ok": true,
+        "items": 78,
+        "relevant": 8
       },
       "manual": {
         "ok": true,
