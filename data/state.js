@@ -1,7 +1,7 @@
 window.MAGEN_STATE = {
   "schema_version": 4,
   "mode": "degraded",
-  "generated_at": "2026-11-30T12:21:46.907353Z",
+  "generated_at": "2026-12-01T02:51:14.178675Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
@@ -41,12 +41,6 @@ window.MAGEN_STATE = {
   "changes": [],
   "signals": [],
   "history": [
-    {
-      "timestamp": "2026-08-10T17:38:47.265150Z",
-      "immediate": 4,
-      "short": 12,
-      "extended": 20
-    },
     {
       "timestamp": "2026-08-10T18:35:35.341333Z",
       "immediate": 3,
@@ -6088,6 +6082,12 @@ window.MAGEN_STATE = {
       "immediate": 0,
       "short": 0,
       "extended": 0
+    },
+    {
+      "timestamp": "2026-12-01T02:51:14.178675Z",
+      "immediate": 0,
+      "short": 0,
+      "extended": 0
     }
   ],
   "health": {
@@ -6097,7 +6097,7 @@ window.MAGEN_STATE = {
     "sources": {
       "gdelt": {
         "ok": false,
-        "error": "HTTP Error 429: Too Many Requests",
+        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
         "carried_forward": 0
       },
       "manual": {
