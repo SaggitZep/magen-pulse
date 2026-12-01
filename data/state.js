@@ -1,7 +1,7 @@
 window.MAGEN_STATE = {
   "schema_version": 4,
   "mode": "degraded",
-  "generated_at": "2026-12-01T02:51:14.178675Z",
+  "generated_at": "2026-12-01T20:15:11.363778Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
@@ -41,12 +41,6 @@ window.MAGEN_STATE = {
   "changes": [],
   "signals": [],
   "history": [
-    {
-      "timestamp": "2026-08-10T18:35:35.341333Z",
-      "immediate": 3,
-      "short": 9,
-      "extended": 16
-    },
     {
       "timestamp": "2026-08-10T19:42:55.187433Z",
       "immediate": 4,
@@ -6088,6 +6082,12 @@ window.MAGEN_STATE = {
       "immediate": 0,
       "short": 0,
       "extended": 0
+    },
+    {
+      "timestamp": "2026-12-01T20:15:11.363778Z",
+      "immediate": 0,
+      "short": 0,
+      "extended": 0
     }
   ],
   "health": {
@@ -6097,7 +6097,7 @@ window.MAGEN_STATE = {
     "sources": {
       "gdelt": {
         "ok": false,
-        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+        "error": "The read operation timed out",
         "carried_forward": 0
       },
       "manual": {
