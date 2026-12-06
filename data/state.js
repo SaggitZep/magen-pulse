@@ -1,52 +1,87 @@
 window.MAGEN_STATE = {
   "schema_version": 4,
-  "mode": "degraded",
-  "generated_at": "2026-12-06T07:56:06.141952Z",
+  "mode": "live",
+  "generated_at": "2026-12-06T16:59:00.189193Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
-      "score": 0,
+      "score": 2,
       "low": 0,
-      "high": 22,
-      "confidence": 18,
+      "high": 17,
+      "confidence": 55,
       "status": "לא זוהה אות חריג"
     },
     "short": {
       "label": "6 שעות",
-      "score": 0,
+      "score": 5,
       "low": 0,
-      "high": 22,
-      "confidence": 18,
+      "high": 20,
+      "confidence": 55,
       "status": "לא זוהה אות חריג"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 0,
+      "score": 9,
       "low": 0,
-      "high": 22,
-      "confidence": 18,
-      "status": "לא זוהה אות חריג"
+      "high": 24,
+      "confidence": 55,
+      "status": "נמוך"
     }
   },
   "coverage": {
-    "percent": 50,
-    "available": 1,
+    "percent": 100,
+    "available": 2,
     "expected": 2
   },
   "velocity": {
-    "level": "יציב",
-    "points_60m": 0
+    "level": "עלייה מתונה",
+    "points_60m": 2
   },
-  "changes": [],
-  "signals": [],
-  "history": [
+  "changes": [
     {
-      "timestamp": "2026-08-11T05:42:31.224975Z",
-      "immediate": 4,
-      "short": 14,
-      "extended": 23
-    },
+      "time": "18:00",
+      "text": "ðŸŽ¥U . S . forces destroy another Iranian sea drone in Straight of Hormuz",
+      "impact": "השפעה מיידית מחושבת: +1.5",
+      "direction": "up",
+      "source": "hayspost.com",
+      "signal_id": "0b0ed3365683d160"
+    }
+  ],
+  "signals": [
+    {
+      "id": "0b0ed3365683d160",
+      "name": "ðŸŽ¥U . S . forces destroy another Iranian sea drone in Straight of Hormuz",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "0b0ed3365683d160",
+      "strength": 0.48,
+      "reliability": 0.56,
+      "freshness": 0.755,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "hayspost.com",
+      "url": "https://hayspost.com/posts/8ccd3727-a6ce-4199-ad37-9f18f7c73fbe",
+      "published_at": "2026-12-06T16:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.5,
+        "short": 5.2,
+        "extended": 8.9
+      }
+    }
+  ],
+  "history": [
     {
       "timestamp": "2026-08-11T06:39:55.780002Z",
       "immediate": 3,
@@ -6088,17 +6123,23 @@ window.MAGEN_STATE = {
       "immediate": 0,
       "short": 0,
       "extended": 0
+    },
+    {
+      "timestamp": "2026-12-06T16:59:00.189193Z",
+      "immediate": 2,
+      "short": 5,
+      "extended": 9
     }
   ],
   "health": {
-    "pipeline": "degraded",
-    "message": "מקור האיסוף הזמני לא ענה ואין אותות עדכניים להצגה.",
-    "last_success": "2026-12-06T00:19:51.967635Z",
+    "pipeline": "ok",
+    "message": "האיסוף הושלם והנתונים מוצגים.",
+    "last_success": "2026-12-06T16:59:00.189193Z",
     "sources": {
       "gdelt": {
-        "ok": false,
-        "error": "HTTP Error 429: Too Many Requests",
-        "carried_forward": 0
+        "ok": true,
+        "items": 21,
+        "relevant": 1
       },
       "manual": {
         "ok": true,
