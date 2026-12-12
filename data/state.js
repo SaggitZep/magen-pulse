@@ -1,7 +1,7 @@
 window.MAGEN_STATE = {
   "schema_version": 4,
   "mode": "degraded",
-  "generated_at": "2026-12-12T04:06:24.128919Z",
+  "generated_at": "2026-12-12T19:40:45.820736Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
@@ -41,12 +41,6 @@ window.MAGEN_STATE = {
   "changes": [],
   "signals": [],
   "history": [
-    {
-      "timestamp": "2026-08-11T18:39:44.469471Z",
-      "immediate": 19,
-      "short": 21,
-      "extended": 20
-    },
     {
       "timestamp": "2026-08-11T19:47:02.671336Z",
       "immediate": 28,
@@ -6085,6 +6079,12 @@ window.MAGEN_STATE = {
     },
     {
       "timestamp": "2026-12-12T04:06:24.128919Z",
+      "immediate": 0,
+      "short": 0,
+      "extended": 0
+    },
+    {
+      "timestamp": "2026-12-12T19:40:45.820736Z",
       "immediate": 0,
       "short": 0,
       "extended": 0
