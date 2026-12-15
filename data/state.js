@@ -1,7 +1,7 @@
 window.MAGEN_STATE = {
   "schema_version": 4,
   "mode": "live",
-  "generated_at": "2026-12-14T12:47:45.185004Z",
+  "generated_at": "2026-12-15T10:22:40.910165Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
@@ -41,12 +41,6 @@ window.MAGEN_STATE = {
   "changes": [],
   "signals": [],
   "history": [
-    {
-      "timestamp": "2026-08-11T22:21:32.174206Z",
-      "immediate": 28,
-      "short": 31,
-      "extended": 29
-    },
     {
       "timestamp": "2026-08-11T23:11:31.561382Z",
       "immediate": 23,
@@ -6088,12 +6082,18 @@ window.MAGEN_STATE = {
       "immediate": 0,
       "short": 0,
       "extended": 0
+    },
+    {
+      "timestamp": "2026-12-15T10:22:40.910165Z",
+      "immediate": 0,
+      "short": 0,
+      "extended": 0
     }
   ],
   "health": {
     "pipeline": "ok",
     "message": "האיסוף הושלם והנתונים מוצגים.",
-    "last_success": "2026-12-14T12:47:45.185004Z",
+    "last_success": "2026-12-15T10:22:40.910165Z",
     "sources": {
       "gdelt": {
         "ok": true,
