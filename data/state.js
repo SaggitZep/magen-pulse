@@ -1,132 +1,46 @@
 window.MAGEN_STATE = {
   "schema_version": 4,
-  "mode": "live",
-  "generated_at": "2026-12-20T20:55:23.755643Z",
+  "mode": "degraded",
+  "generated_at": "2026-12-21T00:21:20.422684Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
-      "score": 2,
+      "score": 0,
       "low": 0,
-      "high": 18,
-      "confidence": 52,
+      "high": 22,
+      "confidence": 18,
       "status": "לא זוהה אות חריג"
     },
     "short": {
       "label": "6 שעות",
-      "score": 6,
+      "score": 0,
       "low": 0,
       "high": 22,
-      "confidence": 52,
+      "confidence": 18,
       "status": "לא זוהה אות חריג"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 9,
+      "score": 0,
       "low": 0,
-      "high": 25,
-      "confidence": 52,
-      "status": "נמוך"
+      "high": 22,
+      "confidence": 18,
+      "status": "לא זוהה אות חריג"
     }
   },
   "coverage": {
-    "percent": 100,
-    "available": 2,
+    "percent": 50,
+    "available": 1,
     "expected": 2
   },
   "velocity": {
-    "level": "עלייה מתונה",
-    "points_60m": 2
+    "level": "ירידה",
+    "points_60m": -2
   },
-  "changes": [
-    {
-      "time": "19:45",
-      "text": "Report : Nuclear Technology Company Expert Killed in Car Explosion Near Tehran",
-      "impact": "השפעה מיידית מחושבת: +1.0",
-      "direction": "up",
-      "source": "haaretz.com",
-      "signal_id": "07b855826124cd29"
-    },
-    {
-      "time": "19:45",
-      "text": "Senate blocks US military spending bill for first time in 65 years amid war on Iran",
-      "impact": "השפעה מיידית מחושבת: +0.7",
-      "direction": "up",
-      "source": "presstv.co.uk",
-      "signal_id": "9d525202dc0a7a97"
-    }
-  ],
-  "signals": [
-    {
-      "id": "07b855826124cd29",
-      "name": "Report : Nuclear Technology Company Expert Killed in Car Explosion Near Tehran",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "07b855826124cd29",
-      "strength": 0.4,
-      "reliability": 0.8,
-      "freshness": 0.404,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "haaretz.com",
-      "url": "https://www.haaretz.com/middle-east-news/2026-12-20/ty-article/two-killed-in-vehicle-explosion-west-of-tehran-report-says/000001a2-93a3-d329-a1a6-bbabffbb0000",
-      "published_at": "2026-12-20T17:45:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.0,
-        "short": 3.3,
-        "extended": 5.7
-      }
-    },
-    {
-      "id": "9d525202dc0a7a97",
-      "name": "Senate blocks US military spending bill for first time in 65 years amid war on Iran",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "9d525202dc0a7a97",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.404,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "presstv.co.uk",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/20/783652/us-military-budget-rejected-despite-a-six-decade-streak-of-passage-in-congress",
-      "published_at": "2026-12-20T17:45:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 0.7,
-        "short": 2.3,
-        "extended": 4.0
-      }
-    }
-  ],
+  "changes": [],
+  "signals": [],
   "history": [
-    {
-      "timestamp": "2026-08-13T05:49:13.367158Z",
-      "immediate": 34,
-      "short": 34,
-      "extended": 32
-    },
     {
       "timestamp": "2026-08-13T07:10:48.286301Z",
       "immediate": 34,
@@ -6168,17 +6082,23 @@ window.MAGEN_STATE = {
       "immediate": 2,
       "short": 6,
       "extended": 9
+    },
+    {
+      "timestamp": "2026-12-21T00:21:20.422684Z",
+      "immediate": 0,
+      "short": 0,
+      "extended": 0
     }
   ],
   "health": {
-    "pipeline": "ok",
-    "message": "האיסוף הושלם והנתונים מוצגים.",
+    "pipeline": "degraded",
+    "message": "מקור האיסוף הזמני לא ענה ואין אותות עדכניים להצגה.",
     "last_success": "2026-12-20T20:55:23.755643Z",
     "sources": {
       "gdelt": {
-        "ok": true,
-        "items": 57,
-        "relevant": 2
+        "ok": false,
+        "error": "HTTP Error 429: Too Many Requests",
+        "carried_forward": 0
       },
       "manual": {
         "ok": true,
