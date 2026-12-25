@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "mode": "degraded",
-  "generated_at": "2026-12-25T08:02:12.170001Z",
+  "generated_at": "2026-12-25T15:39:47.056888Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
@@ -41,12 +41,6 @@
   "changes": [],
   "signals": [],
   "history": [
-    {
-      "timestamp": "2026-08-14T02:41:01.228154Z",
-      "immediate": 10,
-      "short": 11,
-      "extended": 11
-    },
     {
       "timestamp": "2026-08-14T04:31:21.686740Z",
       "immediate": 33,
@@ -6088,6 +6082,12 @@
       "immediate": 0,
       "short": 0,
       "extended": 0
+    },
+    {
+      "timestamp": "2026-12-25T15:39:47.056888Z",
+      "immediate": 0,
+      "short": 0,
+      "extended": 0
     }
   ],
   "health": {
@@ -6097,7 +6097,7 @@
     "sources": {
       "gdelt": {
         "ok": false,
-        "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+        "error": "HTTP Error 429: Too Many Requests",
         "carried_forward": 0
       },
       "manual": {
