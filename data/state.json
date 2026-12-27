@@ -1,52 +1,165 @@
 {
   "schema_version": 4,
-  "mode": "degraded",
-  "generated_at": "2026-12-26T22:43:34.067919Z",
+  "mode": "live",
+  "generated_at": "2026-12-27T01:58:24.697754Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
-      "score": 0,
+      "score": 5,
       "low": 0,
-      "high": 22,
-      "confidence": 18,
+      "high": 19,
+      "confidence": 63,
       "status": "לא זוהה אות חריג"
     },
     "short": {
       "label": "6 שעות",
-      "score": 0,
-      "low": 0,
-      "high": 22,
-      "confidence": 18,
-      "status": "לא זוהה אות חריג"
+      "score": 15,
+      "low": 1,
+      "high": 29,
+      "confidence": 63,
+      "status": "נמוך"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 0,
-      "low": 0,
-      "high": 22,
-      "confidence": 18,
-      "status": "לא זוהה אות חריג"
+      "score": 25,
+      "low": 11,
+      "high": 39,
+      "confidence": 63,
+      "status": "מוגבר"
     }
   },
   "coverage": {
-    "percent": 50,
-    "available": 1,
+    "percent": 100,
+    "available": 2,
     "expected": 2
   },
   "velocity": {
-    "level": "יציב",
-    "points_60m": 0
+    "level": "עלייה מתונה",
+    "points_60m": 5
   },
-  "changes": [],
-  "signals": [],
-  "history": [
+  "changes": [
     {
-      "timestamp": "2026-08-14T11:59:42.660819Z",
-      "immediate": 34,
-      "short": 34,
-      "extended": 34
+      "time": "03:45",
+      "text": "Iran unveils redesigned Shahed 191 drone modeled on captured US aircraft",
+      "impact": "השפעה מיידית מחושבת: +1.9",
+      "direction": "up",
+      "source": "israelnationalnews.com",
+      "signal_id": "a0781536d302d513"
     },
+    {
+      "time": "03:45",
+      "text": "As US Warship Sails Close To Cuba , Is Havana Sitting On Stockpile Pile Of Russian & Iranian Drones ?",
+      "impact": "השפעה מיידית מחושבת: +1.9",
+      "direction": "up",
+      "source": "zerohedge.com",
+      "signal_id": "1acb4fabec9e8591"
+    },
+    {
+      "time": "01:30",
+      "text": "Iran nuclear policy remains unchanged : Foreign minister",
+      "impact": "השפעה מיידית מחושבת: +0.8",
+      "direction": "up",
+      "source": "aa.com.tr",
+      "signal_id": "ed0c28dea53d61f5"
+    }
+  ],
+  "signals": [
+    {
+      "id": "a0781536d302d513",
+      "name": "Iran unveils redesigned Shahed 191 drone modeled on captured US aircraft",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "a0781536d302d513",
+      "strength": 0.48,
+      "reliability": 0.56,
+      "freshness": 0.938,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/439618",
+      "published_at": "2026-12-27T01:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.9,
+        "short": 6.5,
+        "extended": 11.1
+      }
+    },
+    {
+      "id": "1acb4fabec9e8591",
+      "name": "As US Warship Sails Close To Cuba , Is Havana Sitting On Stockpile Pile Of Russian & Iranian Drones ?",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "1acb4fabec9e8591",
+      "strength": 0.48,
+      "reliability": 0.56,
+      "freshness": 0.938,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "zerohedge.com",
+      "url": "https://www.zerohedge.com/geopolitical/us-warship-sails-close-cuba-havana-sitting-stockpile-pile-russian-iranian-drones",
+      "published_at": "2026-12-27T01:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.9,
+        "short": 6.5,
+        "extended": 11.1
+      }
+    },
+    {
+      "id": "ed0c28dea53d61f5",
+      "name": "Iran nuclear policy remains unchanged : Foreign minister",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "ed0c28dea53d61f5",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.493,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "aa.com.tr",
+      "url": "https://aa.com.tr/en/middle-east/iran-s-nuclear-policy-remains-unchanged-foreign-minister/4172122",
+      "published_at": "2026-12-26T23:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.8,
+        "short": 2.9,
+        "extended": 4.9
+      }
+    }
+  ],
+  "history": [
     {
       "timestamp": "2026-08-14T13:33:56.761644Z",
       "immediate": 34,
@@ -6088,17 +6201,23 @@
       "immediate": 0,
       "short": 0,
       "extended": 0
+    },
+    {
+      "timestamp": "2026-12-27T01:58:24.697754Z",
+      "immediate": 5,
+      "short": 15,
+      "extended": 25
     }
   ],
   "health": {
-    "pipeline": "degraded",
-    "message": "מקור האיסוף הזמני לא ענה ואין אותות עדכניים להצגה.",
-    "last_success": "2026-12-24T21:18:42.485034Z",
+    "pipeline": "ok",
+    "message": "האיסוף הושלם והנתונים מוצגים.",
+    "last_success": "2026-12-27T01:58:24.697754Z",
     "sources": {
       "gdelt": {
-        "ok": false,
-        "error": "HTTP Error 429: Too Many Requests",
-        "carried_forward": 0
+        "ok": true,
+        "items": 78,
+        "relevant": 3
       },
       "manual": {
         "ok": true,
