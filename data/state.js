@@ -1,132 +1,46 @@
 window.MAGEN_STATE = {
   "schema_version": 4,
-  "mode": "live",
-  "generated_at": "2026-12-27T08:40:12.465350Z",
+  "mode": "degraded",
+  "generated_at": "2026-12-27T15:41:45.683371Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
-      "score": 2,
+      "score": 0,
       "low": 0,
-      "high": 17,
-      "confidence": 55,
+      "high": 22,
+      "confidence": 18,
       "status": "לא זוהה אות חריג"
     },
     "short": {
       "label": "6 שעות",
-      "score": 7,
+      "score": 0,
       "low": 0,
       "high": 22,
-      "confidence": 55,
+      "confidence": 18,
       "status": "לא זוהה אות חריג"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 13,
+      "score": 0,
       "low": 0,
-      "high": 28,
-      "confidence": 55,
-      "status": "נמוך"
+      "high": 22,
+      "confidence": 18,
+      "status": "לא זוהה אות חריג"
     }
   },
   "coverage": {
-    "percent": 100,
-    "available": 2,
+    "percent": 50,
+    "available": 1,
     "expected": 2
   },
   "velocity": {
     "level": "ירידה",
-    "points_60m": -3
+    "points_60m": -2
   },
-  "changes": [
-    {
-      "time": "09:00",
-      "text": "Iranian , Cuban FMs discuss U . S . threats amid rising tensions - Xinhua",
-      "impact": "השפעה מיידית מחושבת: +1.2",
-      "direction": "up",
-      "source": "english.news.cn",
-      "signal_id": "63f6fde7b3b1ff14"
-    },
-    {
-      "time": "09:00",
-      "text": "Iran nuclear policy remains unchanged : Araghchi",
-      "impact": "השפעה מיידית מחושבת: +1.1",
-      "direction": "up",
-      "source": "tribune.com.pk",
-      "signal_id": "f92033f3ee74400f"
-    }
-  ],
-  "signals": [
-    {
-      "id": "63f6fde7b3b1ff14",
-      "name": "Iranian , Cuban FMs discuss U . S . threats amid rising tensions - Xinhua",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "63f6fde7b3b1ff14",
-      "strength": 0.45,
-      "reliability": 0.56,
-      "freshness": 0.621,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "english.news.cn",
-      "url": "https://english.news.cn/20261227/7e25a9455cdb447db3986165fc514552/c.html",
-      "published_at": "2026-12-27T07:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.2,
-        "short": 4.0,
-        "extended": 6.9
-      }
-    },
-    {
-      "id": "f92033f3ee74400f",
-      "name": "Iran nuclear policy remains unchanged : Araghchi",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "f92033f3ee74400f",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.621,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "tribune.com.pk",
-      "url": "https://tribune.com.pk/story/2647628/irans-nuclear-policy-remains-unchanged-araghchi",
-      "published_at": "2026-12-27T07:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.1,
-        "short": 3.6,
-        "extended": 6.1
-      }
-    }
-  ],
+  "changes": [],
+  "signals": [],
   "history": [
-    {
-      "timestamp": "2026-08-14T14:39:48.949138Z",
-      "immediate": 34,
-      "short": 34,
-      "extended": 34
-    },
     {
       "timestamp": "2026-08-14T15:34:58.692551Z",
       "immediate": 34,
@@ -6168,17 +6082,23 @@ window.MAGEN_STATE = {
       "immediate": 2,
       "short": 7,
       "extended": 13
+    },
+    {
+      "timestamp": "2026-12-27T15:41:45.683371Z",
+      "immediate": 0,
+      "short": 0,
+      "extended": 0
     }
   ],
   "health": {
-    "pipeline": "ok",
-    "message": "האיסוף הושלם והנתונים מוצגים.",
+    "pipeline": "degraded",
+    "message": "מקור האיסוף הזמני לא ענה ואין אותות עדכניים להצגה.",
     "last_success": "2026-12-27T08:40:12.465350Z",
     "sources": {
       "gdelt": {
-        "ok": true,
-        "items": 150,
-        "relevant": 2
+        "ok": false,
+        "error": "HTTP Error 429: Too Many Requests",
+        "carried_forward": 0
       },
       "manual": {
         "ok": true,
