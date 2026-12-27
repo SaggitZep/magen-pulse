@@ -1,32 +1,32 @@
 window.MAGEN_STATE = {
   "schema_version": 4,
   "mode": "live",
-  "generated_at": "2026-12-27T01:58:24.697754Z",
+  "generated_at": "2026-12-27T08:40:12.465350Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
-      "score": 5,
+      "score": 2,
       "low": 0,
-      "high": 19,
-      "confidence": 63,
+      "high": 17,
+      "confidence": 55,
       "status": "לא זוהה אות חריג"
     },
     "short": {
       "label": "6 שעות",
-      "score": 15,
-      "low": 1,
-      "high": 29,
-      "confidence": 63,
-      "status": "נמוך"
+      "score": 7,
+      "low": 0,
+      "high": 22,
+      "confidence": 55,
+      "status": "לא זוהה אות חריג"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 25,
-      "low": 11,
-      "high": 39,
-      "confidence": 63,
-      "status": "מוגבר"
+      "score": 13,
+      "low": 0,
+      "high": 28,
+      "confidence": 55,
+      "status": "נמוך"
     }
   },
   "coverage": {
@@ -35,47 +35,39 @@ window.MAGEN_STATE = {
     "expected": 2
   },
   "velocity": {
-    "level": "עלייה מתונה",
-    "points_60m": 5
+    "level": "ירידה",
+    "points_60m": -3
   },
   "changes": [
     {
-      "time": "03:45",
-      "text": "Iran unveils redesigned Shahed 191 drone modeled on captured US aircraft",
-      "impact": "השפעה מיידית מחושבת: +1.9",
+      "time": "09:00",
+      "text": "Iranian , Cuban FMs discuss U . S . threats amid rising tensions - Xinhua",
+      "impact": "השפעה מיידית מחושבת: +1.2",
       "direction": "up",
-      "source": "israelnationalnews.com",
-      "signal_id": "a0781536d302d513"
+      "source": "english.news.cn",
+      "signal_id": "63f6fde7b3b1ff14"
     },
     {
-      "time": "03:45",
-      "text": "As US Warship Sails Close To Cuba , Is Havana Sitting On Stockpile Pile Of Russian & Iranian Drones ?",
-      "impact": "השפעה מיידית מחושבת: +1.9",
+      "time": "09:00",
+      "text": "Iran nuclear policy remains unchanged : Araghchi",
+      "impact": "השפעה מיידית מחושבת: +1.1",
       "direction": "up",
-      "source": "zerohedge.com",
-      "signal_id": "1acb4fabec9e8591"
-    },
-    {
-      "time": "01:30",
-      "text": "Iran nuclear policy remains unchanged : Foreign minister",
-      "impact": "השפעה מיידית מחושבת: +0.8",
-      "direction": "up",
-      "source": "aa.com.tr",
-      "signal_id": "ed0c28dea53d61f5"
+      "source": "tribune.com.pk",
+      "signal_id": "f92033f3ee74400f"
     }
   ],
   "signals": [
     {
-      "id": "a0781536d302d513",
-      "name": "Iran unveils redesigned Shahed 191 drone modeled on captured US aircraft",
+      "id": "63f6fde7b3b1ff14",
+      "name": "Iranian , Cuban FMs discuss U . S . threats amid rising tensions - Xinhua",
       "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
       "category": "regional_escalation",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "a0781536d302d513",
-      "strength": 0.48,
+      "dependency_group": "63f6fde7b3b1ff14",
+      "strength": 0.45,
       "reliability": 0.56,
-      "freshness": 0.938,
+      "freshness": 0.621,
       "max_effect": {
         "immediate": 20,
         "short": 34,
@@ -86,58 +78,27 @@ window.MAGEN_STATE = {
         "short": 0.76,
         "extended": 1.0
       },
-      "source": "israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/439618",
-      "published_at": "2026-12-27T01:45:00Z",
+      "source": "english.news.cn",
+      "url": "https://english.news.cn/20261227/7e25a9455cdb447db3986165fc514552/c.html",
+      "published_at": "2026-12-27T07:00:00Z",
       "active": true,
       "computed": {
-        "immediate": 1.9,
-        "short": 6.5,
-        "extended": 11.1
+        "immediate": 1.2,
+        "short": 4.0,
+        "extended": 6.9
       }
     },
     {
-      "id": "1acb4fabec9e8591",
-      "name": "As US Warship Sails Close To Cuba , Is Havana Sitting On Stockpile Pile Of Russian & Iranian Drones ?",
+      "id": "f92033f3ee74400f",
+      "name": "Iran nuclear policy remains unchanged : Araghchi",
       "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
       "category": "regional_escalation",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "1acb4fabec9e8591",
-      "strength": 0.48,
-      "reliability": 0.56,
-      "freshness": 0.938,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "zerohedge.com",
-      "url": "https://www.zerohedge.com/geopolitical/us-warship-sails-close-cuba-havana-sitting-stockpile-pile-russian-iranian-drones",
-      "published_at": "2026-12-27T01:45:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.9,
-        "short": 6.5,
-        "extended": 11.1
-      }
-    },
-    {
-      "id": "ed0c28dea53d61f5",
-      "name": "Iran nuclear policy remains unchanged : Foreign minister",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "ed0c28dea53d61f5",
+      "dependency_group": "f92033f3ee74400f",
       "strength": 0.4,
       "reliability": 0.56,
-      "freshness": 0.493,
+      "freshness": 0.621,
       "max_effect": {
         "immediate": 20,
         "short": 34,
@@ -148,24 +109,18 @@ window.MAGEN_STATE = {
         "short": 0.76,
         "extended": 1.0
       },
-      "source": "aa.com.tr",
-      "url": "https://aa.com.tr/en/middle-east/iran-s-nuclear-policy-remains-unchanged-foreign-minister/4172122",
-      "published_at": "2026-12-26T23:30:00Z",
+      "source": "tribune.com.pk",
+      "url": "https://tribune.com.pk/story/2647628/irans-nuclear-policy-remains-unchanged-araghchi",
+      "published_at": "2026-12-27T07:00:00Z",
       "active": true,
       "computed": {
-        "immediate": 0.8,
-        "short": 2.9,
-        "extended": 4.9
+        "immediate": 1.1,
+        "short": 3.6,
+        "extended": 6.1
       }
     }
   ],
   "history": [
-    {
-      "timestamp": "2026-08-14T13:33:56.761644Z",
-      "immediate": 34,
-      "short": 34,
-      "extended": 29
-    },
     {
       "timestamp": "2026-08-14T14:39:48.949138Z",
       "immediate": 34,
@@ -6207,17 +6162,23 @@ window.MAGEN_STATE = {
       "immediate": 5,
       "short": 15,
       "extended": 25
+    },
+    {
+      "timestamp": "2026-12-27T08:40:12.465350Z",
+      "immediate": 2,
+      "short": 7,
+      "extended": 13
     }
   ],
   "health": {
     "pipeline": "ok",
     "message": "האיסוף הושלם והנתונים מוצגים.",
-    "last_success": "2026-12-27T01:58:24.697754Z",
+    "last_success": "2026-12-27T08:40:12.465350Z",
     "sources": {
       "gdelt": {
         "ok": true,
-        "items": 78,
-        "relevant": 3
+        "items": 150,
+        "relevant": 2
       },
       "manual": {
         "ok": true,
