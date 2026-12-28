@@ -1,52 +1,266 @@
 {
   "schema_version": 4,
-  "mode": "degraded",
-  "generated_at": "2026-12-28T05:59:56.456788Z",
+  "mode": "live",
+  "generated_at": "2026-12-28T16:20:30.692677Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
-      "score": 0,
+      "score": 5,
       "low": 0,
-      "high": 22,
-      "confidence": 18,
+      "high": 18,
+      "confidence": 68,
       "status": "לא זוהה אות חריג"
     },
     "short": {
       "label": "6 שעות",
-      "score": 0,
-      "low": 0,
-      "high": 22,
-      "confidence": 18,
-      "status": "לא זוהה אות חריג"
+      "score": 15,
+      "low": 2,
+      "high": 28,
+      "confidence": 68,
+      "status": "נמוך"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 0,
-      "low": 0,
-      "high": 22,
-      "confidence": 18,
-      "status": "לא זוהה אות חריג"
+      "score": 25,
+      "low": 12,
+      "high": 38,
+      "confidence": 68,
+      "status": "מוגבר"
     }
   },
   "coverage": {
-    "percent": 50,
-    "available": 1,
+    "percent": 100,
+    "available": 2,
     "expected": 2
   },
   "velocity": {
-    "level": "ירידה",
-    "points_60m": -13
+    "level": "עלייה מתונה",
+    "points_60m": 5
   },
-  "changes": [],
-  "signals": [],
-  "history": [
+  "changes": [
     {
-      "timestamp": "2026-08-14T18:34:06.560729Z",
-      "immediate": 13,
-      "short": 20,
-      "extended": 25
+      "time": "18:00",
+      "text": "U . S . Strikes Hit Drones and Missiles Containing Iranian , Chinese , and Russian Technology",
+      "impact": "השפעה מיידית מחושבת: +1.9",
+      "direction": "up",
+      "source": "pjmedia.com",
+      "signal_id": "c81629973e532745"
     },
+    {
+      "time": "17:45",
+      "text": "Tehran : Any attack on Iran or its allies will inflict heavier price on enemies",
+      "impact": "השפעה מיידית מחושבת: +1.4",
+      "direction": "up",
+      "source": "presstv.co.uk",
+      "signal_id": "b7d138ad5a11d23f"
+    },
+    {
+      "time": "17:00",
+      "text": "Cuba reported Iranian and Russian drone ties draw scrutiny after US strike",
+      "impact": "השפעה מיידית מחושבת: +1.4",
+      "direction": "up",
+      "source": "jpost.com:443",
+      "signal_id": "cb2ad295f5a29d9d"
+    },
+    {
+      "time": "17:00",
+      "text": "Mideast news : Yemeni market strike , U . S . reaches out to Iran",
+      "impact": "השפעה מיידית מחושבת: +1.2",
+      "direction": "up",
+      "source": "cp24.com",
+      "signal_id": "8526d00316a0ba02"
+    }
+  ],
+  "signals": [
+    {
+      "id": "c81629973e532745",
+      "name": "U . S . Strikes Hit Drones and Missiles Containing Iranian , Chinese , and Russian Technology",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "c81629973e532745",
+      "strength": 0.48,
+      "reliability": 0.56,
+      "freshness": 0.907,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "pjmedia.com",
+      "url": "https://pjmedia.com/catherinesalgado/2026/12/28/iranian-chinese-and-russian-tech-was-in-the-drones-and-missiles-us-hit-n4960842",
+      "published_at": "2026-12-28T16:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.9,
+        "short": 6.3,
+        "extended": 10.7
+      }
+    },
+    {
+      "id": "b7d138ad5a11d23f",
+      "name": "Tehran : Any attack on Iran or its allies will inflict heavier price on enemies",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "b7d138ad5a11d23f",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.844,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "presstv.co.uk",
+      "url": "https://www.presstv.co.uk/Detail/2026/12/28/784269/tehran-any-attack-on-iran-or-its-allies-will-exact-heavier-price-from-enemies",
+      "published_at": "2026-12-28T15:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.4,
+        "short": 4.9,
+        "extended": 8.3
+      }
+    },
+    {
+      "id": "cb2ad295f5a29d9d",
+      "name": "Cuba reported Iranian and Russian drone ties draw scrutiny after US strike",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "cb2ad295f5a29d9d",
+      "strength": 0.48,
+      "reliability": 0.56,
+      "freshness": 0.682,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "jpost.com:443",
+      "url": "https://www.jpost.com:443/middle-east/article-919568",
+      "published_at": "2026-12-28T15:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.4,
+        "short": 4.7,
+        "extended": 8.1
+      }
+    },
+    {
+      "id": "8526d00316a0ba02",
+      "name": "Mideast news : Yemeni market strike , U . S . reaches out to Iran",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "8526d00316a0ba02",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.682,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "cp24.com",
+      "url": "https://www.cp24.com/news/world/2026/12/28/12-killed-in-airstrike-at-yemeni-market-and-other-mideast-news/",
+      "published_at": "2026-12-28T15:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.2,
+        "short": 3.9,
+        "extended": 6.7
+      }
+    },
+    {
+      "id": "c85b56e88307d8c6",
+      "name": "Iran condemns US  military aggression  against Cuba",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "c85b56e88307d8c6",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.444,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "freemalaysiatoday.com",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/28/iran-condemns-us-military-aggression-against-cuba",
+      "published_at": "2026-12-28T13:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.8,
+        "short": 2.6,
+        "extended": 4.4
+      }
+    },
+    {
+      "id": "1065bb82c136c43b",
+      "name": "Iran Foreign Minister Calls US Attack on Cuba Illegal , Cites Hegseth :  Dont Quote Laws to Men With Swords",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "1065bb82c136c43b",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.413,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "ibtimes.co.uk",
+      "url": "https://www.ibtimes.co.uk/iran-condemns-us-strike-cuba-1841321",
+      "published_at": "2026-12-28T13:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.7,
+        "short": 2.4,
+        "extended": 4.1
+      }
+    }
+  ],
+  "history": [
     {
       "timestamp": "2026-08-14T19:38:14.114132Z",
       "immediate": 10,
@@ -6088,17 +6302,23 @@
       "immediate": 0,
       "short": 0,
       "extended": 0
+    },
+    {
+      "timestamp": "2026-12-28T16:20:30.692677Z",
+      "immediate": 5,
+      "short": 15,
+      "extended": 25
     }
   ],
   "health": {
-    "pipeline": "degraded",
-    "message": "מקור האיסוף הזמני לא ענה ואין אותות עדכניים להצגה.",
-    "last_success": "2026-12-27T23:54:54.413400Z",
+    "pipeline": "ok",
+    "message": "האיסוף הושלם והנתונים מוצגים.",
+    "last_success": "2026-12-28T16:20:30.692677Z",
     "sources": {
       "gdelt": {
-        "ok": false,
-        "error": "HTTP Error 429: Too Many Requests",
-        "carried_forward": 0
+        "ok": true,
+        "items": 150,
+        "relevant": 6
       },
       "manual": {
         "ok": true,
