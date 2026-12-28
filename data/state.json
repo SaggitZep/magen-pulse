@@ -1,365 +1,46 @@
 {
   "schema_version": 4,
-  "mode": "live",
-  "generated_at": "2026-12-27T23:54:54.413400Z",
+  "mode": "degraded",
+  "generated_at": "2026-12-28T05:59:56.456788Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
-      "score": 13,
+      "score": 0,
       "low": 0,
-      "high": 26,
-      "confidence": 66,
-      "status": "נמוך"
+      "high": 22,
+      "confidence": 18,
+      "status": "לא זוהה אות חריג"
     },
     "short": {
       "label": "6 שעות",
-      "score": 21,
-      "low": 8,
-      "high": 34,
-      "confidence": 67,
-      "status": "נמוך"
+      "score": 0,
+      "low": 0,
+      "high": 22,
+      "confidence": 18,
+      "status": "לא זוהה אות חריג"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 26,
-      "low": 13,
-      "high": 39,
-      "confidence": 67,
-      "status": "מוגבר"
+      "score": 0,
+      "low": 0,
+      "high": 22,
+      "confidence": 18,
+      "status": "לא זוהה אות חריג"
     }
   },
   "coverage": {
-    "percent": 100,
-    "available": 2,
+    "percent": 50,
+    "available": 1,
     "expected": 2
   },
   "velocity": {
-    "level": "עלייה מהירה",
-    "points_60m": 13
+    "level": "ירידה",
+    "points_60m": -13
   },
-  "changes": [
-    {
-      "time": "22:30",
-      "text": "Iran military chief :  Strategic  unity of resistance front will ensure  ultimate victory  over Israel",
-      "impact": "השפעה מיידית מחושבת: +9.3",
-      "direction": "up",
-      "source": "presstv.co.uk",
-      "signal_id": "70a3bb8caf12fdc7"
-    },
-    {
-      "time": "01:15",
-      "text": "Iranian army says it downed US drone near Strait of Hormuz",
-      "impact": "השפעה מיידית מחושבת: +1.7",
-      "direction": "up",
-      "source": "aa.com.tr",
-      "signal_id": "ba59687cec352782"
-    },
-    {
-      "time": "00:45",
-      "text": "Iran announces downing of US drone",
-      "impact": "השפעה מיידית מחושבת: +1.5",
-      "direction": "up",
-      "source": "en.apa.az",
-      "signal_id": "1bdf36f01615e788"
-    },
-    {
-      "time": "01:00",
-      "text": "Shock as Don Jr slates his dad disastrous Iran war , with new military report revealing bombing was so badly planned that US no longer has enough weapons to see off China",
-      "impact": "השפעה מיידית מחושבת: +1.3",
-      "direction": "up",
-      "source": "dailymail.com",
-      "signal_id": "9280f5e9eba2dae1"
-    }
-  ],
-  "signals": [
-    {
-      "id": "70a3bb8caf12fdc7",
-      "name": "Iran military chief :  Strategic  unity of resistance front will ensure  ultimate victory  over Israel",
-      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
-      "category": "direct_intent",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "70a3bb8caf12fdc7",
-      "strength": 0.5,
-      "reliability": 0.56,
-      "freshness": 0.377,
-      "max_effect": {
-        "immediate": 88,
-        "short": 78,
-        "extended": 52
-      },
-      "relevance": {
-        "immediate": 1.0,
-        "short": 0.88,
-        "extended": 0.56
-      },
-      "source": "presstv.co.uk",
-      "url": "https://www.presstv.co.uk/Detail/2026/12/27/784212/irans-military-chief-strategic-unity-of-resistance-front-will-ensure-ultimate-victory-over-israel",
-      "published_at": "2026-12-27T20:30:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 9.3,
-        "short": 7.2,
-        "extended": 3.1
-      }
-    },
-    {
-      "id": "ba59687cec352782",
-      "name": "Iranian army says it downed US drone near Strait of Hormuz",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "ba59687cec352782",
-      "strength": 0.48,
-      "reliability": 0.56,
-      "freshness": 0.827,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "aa.com.tr",
-      "url": "https://aa.com.tr/en/middle-east/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz/4172766",
-      "published_at": "2026-12-27T23:15:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.7,
-        "short": 5.7,
-        "extended": 9.8
-      }
-    },
-    {
-      "id": "1bdf36f01615e788",
-      "name": "Iran announces downing of US drone",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "1bdf36f01615e788",
-      "strength": 0.48,
-      "reliability": 0.56,
-      "freshness": 0.717,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "en.apa.az",
-      "url": "https://en.apa.az/asia/iran-announces-downing-of-us-drone-544776",
-      "published_at": "2026-12-27T22:45:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.5,
-        "short": 5.0,
-        "extended": 8.5
-      }
-    },
-    {
-      "id": "9280f5e9eba2dae1",
-      "name": "Shock as Don Jr slates his dad disastrous Iran war , with new military report revealing bombing was so badly planned that US no longer has enough weapons to see off China",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "9280f5e9eba2dae1",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.77,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16396467/don-jr-dad-iran-war-military-report-badly-planned-weapons-fight-chinese.html",
-      "published_at": "2026-12-27T23:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.3,
-        "short": 4.5,
-        "extended": 7.6
-      }
-    },
-    {
-      "id": "1448d7ccc3d09ff5",
-      "name": "हमलों के बावजूद परमाणु कार्यक्रम तेज करेगा ईरान , 440 किलो यूरेनियम देने से इनकार ; अमेरिका से बातचीत पर भी रोक - iran defies attacks boosts nuclear program refuses uranium transfer",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "1448d7ccc3d09ff5",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.717,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "jagran.com",
-      "url": "https://www.jagran.com/news/national-iran-defies-attacks-boosts-nuclear-program-refuses-uranium-transfer-40483508.html",
-      "published_at": "2026-12-27T22:45:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.2,
-        "short": 4.2,
-        "extended": 7.1
-      }
-    },
-    {
-      "id": "c5a3db015c170c72",
-      "name": "Iran plans to more than double military spending , president says",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "c5a3db015c170c72",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.539,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "clevelandjewishnews.com",
-      "url": "https://www.clevelandjewishnews.com/jns/iran-plans-to-more-than-double-military-spending-president-says/article_8cacee65-5523-5191-ad13-7571eefd1a01.html",
-      "published_at": "2026-12-27T21:45:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 0.9,
-        "short": 3.1,
-        "extended": 5.3
-      }
-    },
-    {
-      "id": "e82a4aa8c8cbe259",
-      "name": "Iran says it will continue nuclear activities  stronger than before",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "e82a4aa8c8cbe259",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.467,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "dunyanews.tv",
-      "url": "https://dunyanews.tv/en/World/990498-iran-says-it-will-continue-nuclear-activities-stronger-than-before",
-      "published_at": "2026-12-27T21:15:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 0.8,
-        "short": 2.7,
-        "extended": 4.6
-      }
-    },
-    {
-      "id": "8085078063423a13",
-      "name": "Iraq Reshuffles Military Leadership As Zaidi Targets Iran - backed Militias",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "8085078063423a13",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.467,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "i24news.tv",
-      "url": "https://www.i24news.tv/en/news/middle-east/iran-eastern-states/artc-iraq-reshuffles-military-leadership-as-zaidi-targets-iran-backed-militias",
-      "published_at": "2026-12-27T21:15:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 0.8,
-        "short": 2.7,
-        "extended": 4.6
-      }
-    },
-    {
-      "id": "728638dc5604c86d",
-      "name": "Iran to continue nuclear program  stronger than before",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "728638dc5604c86d",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.327,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "perthnow.com.au",
-      "url": "https://www.perthnow.com.au/news/conflict/iran-to-continue-nuclear-program-stronger-than-before-c-23344702",
-      "published_at": "2026-12-27T20:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 0.6,
-        "short": 1.9,
-        "extended": 3.2
-      }
-    }
-  ],
+  "changes": [],
+  "signals": [],
   "history": [
-    {
-      "timestamp": "2026-08-14T17:35:55.334472Z",
-      "immediate": 30,
-      "short": 31,
-      "extended": 26
-    },
     {
       "timestamp": "2026-08-14T18:34:06.560729Z",
       "immediate": 13,
@@ -6401,17 +6082,23 @@
       "immediate": 13,
       "short": 21,
       "extended": 26
+    },
+    {
+      "timestamp": "2026-12-28T05:59:56.456788Z",
+      "immediate": 0,
+      "short": 0,
+      "extended": 0
     }
   ],
   "health": {
-    "pipeline": "ok",
-    "message": "האיסוף הושלם והנתונים מוצגים.",
+    "pipeline": "degraded",
+    "message": "מקור האיסוף הזמני לא ענה ואין אותות עדכניים להצגה.",
     "last_success": "2026-12-27T23:54:54.413400Z",
     "sources": {
       "gdelt": {
-        "ok": true,
-        "items": 150,
-        "relevant": 9
+        "ok": false,
+        "error": "HTTP Error 429: Too Many Requests",
+        "carried_forward": 0
       },
       "manual": {
         "ok": true,
