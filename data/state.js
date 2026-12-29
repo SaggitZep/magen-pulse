@@ -1,303 +1,46 @@
 window.MAGEN_STATE = {
   "schema_version": 4,
-  "mode": "live",
-  "generated_at": "2026-12-29T15:59:46.942377Z",
+  "mode": "degraded",
+  "generated_at": "2026-12-29T22:09:33.600580Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
-      "score": 4,
+      "score": 0,
       "low": 0,
-      "high": 17,
-      "confidence": 69,
+      "high": 22,
+      "confidence": 18,
       "status": "לא זוהה אות חריג"
     },
     "short": {
       "label": "6 שעות",
-      "score": 14,
-      "low": 1,
-      "high": 27,
-      "confidence": 69,
-      "status": "נמוך"
+      "score": 0,
+      "low": 0,
+      "high": 22,
+      "confidence": 18,
+      "status": "לא זוהה אות חריג"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 23,
-      "low": 10,
-      "high": 36,
-      "confidence": 69,
-      "status": "מוגבר"
+      "score": 0,
+      "low": 0,
+      "high": 22,
+      "confidence": 18,
+      "status": "לא זוהה אות חריג"
     }
   },
   "coverage": {
-    "percent": 100,
-    "available": 2,
+    "percent": 50,
+    "available": 1,
     "expected": 2
   },
   "velocity": {
-    "level": "עלייה מתונה",
-    "points_60m": 4
+    "level": "ירידה",
+    "points_60m": -4
   },
-  "changes": [
-    {
-      "time": "17:30",
-      "text": "Iran FM Araghchi calls US attack on Cuba",
-      "impact": "השפעה מיידית מחושבת: +1.5",
-      "direction": "up",
-      "source": "middleeaststar.com",
-      "signal_id": "b24e3f80aae70069"
-    },
-    {
-      "time": "17:30",
-      "text": "Ghalibaf accuses US of attacking Cuba to conceal failures against Iran",
-      "impact": "השפעה מיידית מחושבת: +1.5",
-      "direction": "up",
-      "source": "samaa.tv",
-      "signal_id": "9cea601cfb987271"
-    },
-    {
-      "time": "16:45",
-      "text": "US Military Strikes Iranian Sea Drone Possibly Trying  To Lay Mines in the Strait of Hormuz , CENTCOM Says",
-      "impact": "השפעה מיידית מחושבת: +1.4",
-      "direction": "up",
-      "source": "ibtimes.co.uk",
-      "signal_id": "6dc4dbc75af3ce0e"
-    },
-    {
-      "time": "16:45",
-      "text": "Cuba - Iran Ties Cited in US Airstrike Aftermath ; Analyst Claims Israel has Degraded Hezbollah Power in Lebanon",
-      "impact": "השפעה מיידית מחושבת: +1.2",
-      "direction": "up",
-      "source": "cbn.com",
-      "signal_id": "3ceabb2c262b56db"
-    }
-  ],
-  "signals": [
-    {
-      "id": "b24e3f80aae70069",
-      "name": "Iran FM Araghchi calls US attack on Cuba",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "b24e3f80aae70069",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.868,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "middleeaststar.com",
-      "url": "http://www.middleeaststar.com/news/279531698/iran-fm-araghchi-calls-us-attack-on-cuba-illegitimate-signs-energy-diplomacy-mou-with-oil-ministry",
-      "published_at": "2026-12-29T15:30:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.5,
-        "short": 5.0,
-        "extended": 8.6
-      }
-    },
-    {
-      "id": "9cea601cfb987271",
-      "name": "Ghalibaf accuses US of attacking Cuba to conceal failures against Iran",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "9cea601cfb987271",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.868,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "samaa.tv",
-      "url": "https://www.samaa.tv/2087363068-ghalibaf-accuses-us-of-attacking-cuba-to-conceal-failures-against-iran",
-      "published_at": "2026-12-29T15:30:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.5,
-        "short": 5.0,
-        "extended": 8.6
-      }
-    },
-    {
-      "id": "6dc4dbc75af3ce0e",
-      "name": "US Military Strikes Iranian Sea Drone Possibly Trying  To Lay Mines in the Strait of Hormuz , CENTCOM Says",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "6dc4dbc75af3ce0e",
-      "strength": 0.48,
-      "reliability": 0.56,
-      "freshness": 0.7,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "ibtimes.co.uk",
-      "url": "https://www.ibtimes.co.uk/us-destroys-iranian-sea-drone-tanker-attacks-oman-1841655",
-      "published_at": "2026-12-29T14:45:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.4,
-        "short": 4.9,
-        "extended": 8.3
-      }
-    },
-    {
-      "id": "3ceabb2c262b56db",
-      "name": "Cuba - Iran Ties Cited in US Airstrike Aftermath ; Analyst Claims Israel has Degraded Hezbollah Power in Lebanon",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "3ceabb2c262b56db",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.7,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "cbn.com",
-      "url": "https://cbn.com/news/israel/cuba-iran-ties-cited-us-airstrike-aftermath-analyst-claims-israel-has-degraded",
-      "published_at": "2026-12-29T14:45:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.2,
-        "short": 4.1,
-        "extended": 6.9
-      }
-    },
-    {
-      "id": "739bab0dfa8582fc",
-      "name": "Secret study finds major US military lapses in Iran war : Report",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "739bab0dfa8582fc",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.7,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "dailysabah.com",
-      "url": "https://www.dailysabah.com/world/mid-east/secret-study-finds-major-us-military-lapses-in-iran-war-report",
-      "published_at": "2026-12-29T14:45:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.2,
-        "short": 4.1,
-        "extended": 6.9
-      }
-    },
-    {
-      "id": "9daabecd866a9c12",
-      "name": "Qatari LNG Tanker Damaged in Strait of Hormuz Days After Doha Accuses Iran of Earlier Attack",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "9daabecd866a9c12",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.607,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "peakoil.com",
-      "url": "https://peakoil.com/publicpolicy/qatari-lng-tanker-damaged-in-strait-of-hormuz-days-after-doha-accuses-iran-of-earlier-attack",
-      "published_at": "2026-12-29T14:15:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.0,
-        "short": 3.5,
-        "extended": 6.0
-      }
-    },
-    {
-      "id": "9686ea8cb3863114",
-      "name": "Iran Economy is in Crisis . It is Still Bolstering Military Spending as U . S . War Continues .",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "9686ea8cb3863114",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.425,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "ibtimes.com",
-      "url": "https://www.ibtimes.com/iran-military-budget-economic-crisis-sanctions-3811344",
-      "published_at": "2026-12-29T13:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 0.7,
-        "short": 2.5,
-        "extended": 4.2
-      }
-    }
-  ],
+  "changes": [],
+  "signals": [],
   "history": [
-    {
-      "timestamp": "2026-08-14T21:22:02.538744Z",
-      "immediate": 2,
-      "short": 7,
-      "extended": 11
-    },
     {
       "timestamp": "2026-08-14T21:49:25.710984Z",
       "immediate": 2,
@@ -6339,17 +6082,23 @@ window.MAGEN_STATE = {
       "immediate": 4,
       "short": 14,
       "extended": 23
+    },
+    {
+      "timestamp": "2026-12-29T22:09:33.600580Z",
+      "immediate": 0,
+      "short": 0,
+      "extended": 0
     }
   ],
   "health": {
-    "pipeline": "ok",
-    "message": "האיסוף הושלם והנתונים מוצגים.",
+    "pipeline": "degraded",
+    "message": "מקור האיסוף הזמני לא ענה ואין אותות עדכניים להצגה.",
     "last_success": "2026-12-29T15:59:46.942377Z",
     "sources": {
       "gdelt": {
-        "ok": true,
-        "items": 150,
-        "relevant": 7
+        "ok": false,
+        "error": "HTTP Error 429: Too Many Requests",
+        "carried_forward": 0
       },
       "manual": {
         "ok": true,
