@@ -1,7 +1,7 @@
 window.MAGEN_STATE = {
   "schema_version": 4,
   "mode": "degraded",
-  "generated_at": "2026-12-29T00:42:30.570331Z",
+  "generated_at": "2026-12-29T07:43:41.589594Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
@@ -35,18 +35,12 @@ window.MAGEN_STATE = {
     "expected": 2
   },
   "velocity": {
-    "level": "ירידה",
-    "points_60m": -5
+    "level": "יציב",
+    "points_60m": 0
   },
   "changes": [],
   "signals": [],
   "history": [
-    {
-      "timestamp": "2026-08-14T20:16:09.230012Z",
-      "immediate": 8,
-      "short": 13,
-      "extended": 16
-    },
     {
       "timestamp": "2026-08-14T20:52:21.808178Z",
       "immediate": 7,
@@ -6085,6 +6079,12 @@ window.MAGEN_STATE = {
     },
     {
       "timestamp": "2026-12-29T00:42:30.570331Z",
+      "immediate": 0,
+      "short": 0,
+      "extended": 0
+    },
+    {
+      "timestamp": "2026-12-29T07:43:41.589594Z",
       "immediate": 0,
       "short": 0,
       "extended": 0
