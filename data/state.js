@@ -1,31 +1,31 @@
 window.MAGEN_STATE = {
   "schema_version": 4,
   "mode": "live",
-  "generated_at": "2026-12-30T02:42:28.448600Z",
+  "generated_at": "2026-12-30T09:56:39.606158Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
-      "score": 57,
-      "low": 44,
-      "high": 70,
-      "confidence": 68,
-      "status": "משמעותי"
+      "score": 34,
+      "low": 22,
+      "high": 46,
+      "confidence": 72,
+      "status": "מוגבר"
     },
     "short": {
       "label": "6 שעות",
-      "score": 51,
-      "low": 38,
-      "high": 64,
-      "confidence": 69,
-      "status": "משמעותי"
+      "score": 34,
+      "low": 22,
+      "high": 46,
+      "confidence": 71,
+      "status": "מוגבר"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 35,
-      "low": 22,
-      "high": 48,
-      "confidence": 69,
+      "score": 30,
+      "low": 18,
+      "high": 42,
+      "confidence": 70,
       "status": "מוגבר"
     }
   },
@@ -35,117 +35,55 @@ window.MAGEN_STATE = {
     "expected": 2
   },
   "velocity": {
-    "level": "זינוק חריג",
-    "points_60m": 57
+    "level": "ירידה",
+    "points_60m": -23
   },
   "changes": [
     {
-      "time": "03:30",
-      "text": "Israeli intelligence informed US that Iran delivered drones to Cuba",
-      "impact": "השפעה מיידית מחושבת: +26.7",
+      "time": "11:30",
+      "text": "Israeli intelligence warned Trump in 2025 of Iranian drones in Cuba , US intelligence uncorroborated : Report",
+      "impact": "השפעה מיידית מחושבת: +25.2",
       "direction": "up",
-      "source": "jpost.com",
-      "signal_id": "f8c25697ec4e1762"
+      "source": "iranherald.com",
+      "signal_id": "31478fa22d9730fe"
     },
     {
-      "time": "03:30",
-      "text": "דיווח : טראמפ קיבל אשתקד מישראל מודיעין על העברת כטב  מים מאיראן לקובה",
-      "impact": "השפעה מיידית מחושבת: +26.7",
+      "time": "11:15",
+      "text": "Trump a primit informații despre drone iraniene în Cuba de la serviciile secrete israeliene",
+      "impact": "השפעה מיידית מחושבת: +23.4",
       "direction": "up",
-      "source": "ynet.co.il",
-      "signal_id": "2f18f46fbd56bd7b"
+      "source": "adevarul.ro",
+      "signal_id": "f5c845c3752c74a6"
     },
     {
-      "time": "03:00",
-      "text": "ישראל הזהירה את טראמפ כבר לפני שנה וחצי : איראן העבירה כטב ״ מים לקובה",
-      "impact": "השפעה מיידית מחושבת: +17.5",
+      "time": "11:00",
+      "text": "Inteligência de Israel alertou Trump sobre supostos drones iranianos em Cuba , diz mídia",
+      "impact": "השפעה מיידית מחושבת: +21.8",
       "direction": "up",
-      "source": "walla.co.il:443",
-      "signal_id": "a49dbb6a63bcdc39"
+      "source": "noticiabrasil.net.br",
+      "signal_id": "dda3305010843035"
     },
     {
-      "time": "02:45",
-      "text": "Israelul l - ar fi avertizat pe Trump că Iranul a trimis drone în Cuba , care ar putea lovi Mar - a - Lago",
-      "impact": "השפעה מיידית מחושבת: +16.3",
+      "time": "11:00",
+      "text": "Drone iraniene în Cuba , cu Mar - a - Lago în vizor ? Avertismentul pe care Israelul i l - ar fi transmis lui Trump",
+      "impact": "השפעה מיידית מחושבת: +21.8",
       "direction": "up",
-      "source": "mediafax.ro",
-      "signal_id": "7df75cd7bf1dd1c1"
+      "source": "jurnalul.ro",
+      "signal_id": "098c86ae701573e1"
     }
   ],
   "signals": [
     {
-      "id": "f8c25697ec4e1762",
-      "name": "Israeli intelligence informed US that Iran delivered drones to Cuba",
+      "id": "31478fa22d9730fe",
+      "name": "Israeli intelligence warned Trump in 2025 of Iranian drones in Cuba , US intelligence uncorroborated : Report",
       "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
       "category": "direct_intent",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "f8c25697ec4e1762",
-      "strength": 0.58,
-      "reliability": 0.74,
-      "freshness": 0.708,
-      "max_effect": {
-        "immediate": 88,
-        "short": 78,
-        "extended": 52
-      },
-      "relevance": {
-        "immediate": 1.0,
-        "short": 0.88,
-        "extended": 0.56
-      },
-      "source": "jpost.com",
-      "url": "https://www.jpost.com/israel-news/article-919751",
-      "published_at": "2026-12-30T01:30:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 26.7,
-        "short": 20.9,
-        "extended": 8.8
-      }
-    },
-    {
-      "id": "2f18f46fbd56bd7b",
-      "name": "דיווח : טראמפ קיבל אשתקד מישראל מודיעין על העברת כטב  מים מאיראן לקובה",
-      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
-      "category": "direct_intent",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "2f18f46fbd56bd7b",
-      "strength": 0.58,
-      "reliability": 0.74,
-      "freshness": 0.708,
-      "max_effect": {
-        "immediate": 88,
-        "short": 78,
-        "extended": 52
-      },
-      "relevance": {
-        "immediate": 1.0,
-        "short": 0.88,
-        "extended": 0.56
-      },
-      "source": "ynet.co.il",
-      "url": "https://www.ynet.co.il/news/article/hyygtobmxe",
-      "published_at": "2026-12-30T01:30:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 26.7,
-        "short": 20.9,
-        "extended": 8.8
-      }
-    },
-    {
-      "id": "a49dbb6a63bcdc39",
-      "name": "ישראל הזהירה את טראמפ כבר לפני שנה וחצי : איראן העבירה כטב ״ מים לקובה",
-      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
-      "category": "direct_intent",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "a49dbb6a63bcdc39",
+      "dependency_group": "31478fa22d9730fe",
       "strength": 0.58,
       "reliability": 0.56,
-      "freshness": 0.614,
+      "freshness": 0.881,
       "max_effect": {
         "immediate": 88,
         "short": 78,
@@ -156,27 +94,27 @@ window.MAGEN_STATE = {
         "short": 0.88,
         "extended": 0.56
       },
-      "source": "walla.co.il:443",
-      "url": "https://www.walla.co.il:443/news/world/383968520",
-      "published_at": "2026-12-30T01:00:00Z",
+      "source": "iranherald.com",
+      "url": "http://www.iranherald.com/news/279533005/israeli-intelligence-warned-trump-in-2025-of-iranian-drones-in-cuba-us-intelligence-uncorroborated-report",
+      "published_at": "2026-12-30T09:30:00Z",
       "active": true,
       "computed": {
-        "immediate": 17.5,
-        "short": 13.7,
-        "extended": 5.8
+        "immediate": 25.2,
+        "short": 19.6,
+        "extended": 8.3
       }
     },
     {
-      "id": "7df75cd7bf1dd1c1",
-      "name": "Israelul l - ar fi avertizat pe Trump că Iranul a trimis drone în Cuba , care ar putea lovi Mar - a - Lago",
+      "id": "f5c845c3752c74a6",
+      "name": "Trump a primit informații despre drone iraniene în Cuba de la serviciile secrete israeliene",
       "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
       "category": "direct_intent",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "7df75cd7bf1dd1c1",
+      "dependency_group": "f5c845c3752c74a6",
       "strength": 0.58,
       "reliability": 0.56,
-      "freshness": 0.572,
+      "freshness": 0.82,
       "max_effect": {
         "immediate": 88,
         "short": 78,
@@ -187,27 +125,27 @@ window.MAGEN_STATE = {
         "short": 0.88,
         "extended": 0.56
       },
-      "source": "mediafax.ro",
-      "url": "https://www.mediafax.ro/externe/israelul-l-ar-fi-avertizat-pe-trump-ca-iranul-a-trimis-drone-in-cuba-care-ar-putea-lovi-mar-a-lago-23867398",
-      "published_at": "2026-12-30T00:45:00Z",
+      "source": "adevarul.ro",
+      "url": "https://adevarul.ro/stiri-externe/sua/trump-a-primit-informatii-despre-drone-iraniene-in-2582726.html",
+      "published_at": "2026-12-30T09:15:00Z",
       "active": true,
       "computed": {
-        "immediate": 16.3,
-        "short": 12.8,
-        "extended": 5.4
+        "immediate": 23.4,
+        "short": 18.3,
+        "extended": 7.8
       }
     },
     {
-      "id": "99c068c9a42acda8",
-      "name": "Trump reportedly warned by Israeli intelligence of Iranian drones in Cuba that could attack Mar - a - Lago",
+      "id": "dda3305010843035",
+      "name": "Inteligência de Israel alertou Trump sobre supostos drones iranianos em Cuba , diz mídia",
       "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
       "category": "direct_intent",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "99c068c9a42acda8",
+      "dependency_group": "dda3305010843035",
       "strength": 0.58,
       "reliability": 0.56,
-      "freshness": 0.532,
+      "freshness": 0.764,
       "max_effect": {
         "immediate": 88,
         "short": 78,
@@ -218,58 +156,27 @@ window.MAGEN_STATE = {
         "short": 0.88,
         "extended": 0.56
       },
-      "source": "independent.co.uk",
-      "url": "https://www.independent.co.uk/news/world/americas/trump-israeli-intelligence-iran-drones-cuba-attack-b3109842.html",
-      "published_at": "2026-12-30T00:30:00Z",
+      "source": "noticiabrasil.net.br",
+      "url": "https://noticiabrasil.net.br/20261230/inteligencia-de-israel-alertou-trump-sobre-supostos-drones-iranianos-em-cuba-diz-midia-57493758.html",
+      "published_at": "2026-12-30T09:00:00Z",
       "active": true,
       "computed": {
-        "immediate": 15.2,
-        "short": 11.9,
-        "extended": 5.0
+        "immediate": 21.8,
+        "short": 17.0,
+        "extended": 7.2
       }
     },
     {
-      "id": "25df7081d7f10fb0",
-      "name": "Trump weighs renewed military operations against Iran as US and Israel coordinate strategy",
+      "id": "098c86ae701573e1",
+      "name": "Drone iraniene în Cuba , cu Mar - a - Lago în vizor ? Avertismentul pe care Israelul i l - ar fi transmis lui Trump",
       "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
       "category": "direct_intent",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "25df7081d7f10fb0",
-      "strength": 0.5,
-      "reliability": 0.56,
-      "freshness": 0.614,
-      "max_effect": {
-        "immediate": 88,
-        "short": 78,
-        "extended": 52
-      },
-      "relevance": {
-        "immediate": 1.0,
-        "short": 0.88,
-        "extended": 0.56
-      },
-      "source": "thehindubusinessline.com",
-      "url": "https://www.thehindubusinessline.com/news/world/trump-weighs-resuming-major-military-operations-against-iran-in-coming-weeks/article71870428.ece",
-      "published_at": "2026-12-30T01:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 15.1,
-        "short": 11.8,
-        "extended": 5.0
-      }
-    },
-    {
-      "id": "feaaf0fba1acb2ce",
-      "name": "מקורות : טראמפ עודכן במודיעין ישראלי , לפיו קובה קיבלה כטב  מים מאיראן",
-      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
-      "category": "direct_intent",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "feaaf0fba1acb2ce",
+      "dependency_group": "098c86ae701573e1",
       "strength": 0.58,
       "reliability": 0.56,
-      "freshness": 0.495,
+      "freshness": 0.764,
       "max_effect": {
         "immediate": 88,
         "short": 78,
@@ -280,89 +187,27 @@ window.MAGEN_STATE = {
         "short": 0.88,
         "extended": 0.56
       },
-      "source": "haaretz.co.il",
-      "url": "https://www.haaretz.co.il/news/world/america/2026-12-30/ty-article/000001a2-c3e6-df74-a3ff-dfe623550000",
-      "published_at": "2026-12-30T00:15:00Z",
+      "source": "jurnalul.ro",
+      "url": "https://jurnalul.ro/stiri/externe/drone-iraniene-cuba-mar-a-lago-vizor-avertisment-israelul-transmis-trump-1053416.html",
+      "published_at": "2026-12-30T09:00:00Z",
       "active": true,
       "computed": {
-        "immediate": 14.1,
-        "short": 11.0,
-        "extended": 4.7
+        "immediate": 21.8,
+        "short": 17.0,
+        "extended": 7.2
       }
     },
     {
-      "id": "b1676c2fa8711229",
-      "name": "Report : Israeli intelligence warned Trump of Iranian drones in Cuba",
-      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
-      "category": "direct_intent",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "b1676c2fa8711229",
-      "strength": 0.58,
-      "reliability": 0.56,
-      "freshness": 0.347,
-      "max_effect": {
-        "immediate": 88,
-        "short": 78,
-        "extended": 52
-      },
-      "relevance": {
-        "immediate": 1.0,
-        "short": 0.88,
-        "extended": 0.56
-      },
-      "source": "israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/439930",
-      "published_at": "2026-12-29T23:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 9.9,
-        "short": 7.7,
-        "extended": 3.3
-      }
-    },
-    {
-      "id": "50e52c4bb6467767",
-      "name": "Israel alertou Trump para alegado envio de drones iranianos a Cuba com possível alvo em Mar - a - Lago",
-      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
-      "category": "direct_intent",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "50e52c4bb6467767",
-      "strength": 0.58,
-      "reliability": 0.56,
-      "freshness": 0.347,
-      "max_effect": {
-        "immediate": 88,
-        "short": 78,
-        "extended": 52
-      },
-      "relevance": {
-        "immediate": 1.0,
-        "short": 0.88,
-        "extended": 0.56
-      },
-      "source": "sapo.pt",
-      "url": "https://sapo.pt/artigo/israel-alertou-trump-para-alegado-envio-de-drones-iranianos-a-cuba-com-possivel-alvo-em-mar-a-lago-6b3434504ecad1b7e5e87734",
-      "published_at": "2026-12-29T23:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 9.9,
-        "short": 7.7,
-        "extended": 3.3
-      }
-    },
-    {
-      "id": "dca6abbfd8769a03",
-      "name": "Cuba weighs  military strike  against US as Iran urges Havana to retaliate for Trump bombing drone facility",
+      "id": "4643d272c7e6e962",
+      "name": "Absolutely no justification : Iran slams US strikes on Cuba at UNSC",
       "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
       "category": "regional_escalation",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "dca6abbfd8769a03",
-      "strength": 0.48,
+      "dependency_group": "4643d272c7e6e962",
+      "strength": 0.4,
       "reliability": 0.56,
-      "freshness": 0.708,
+      "freshness": 0.764,
       "max_effect": {
         "immediate": 20,
         "short": 34,
@@ -373,58 +218,27 @@ window.MAGEN_STATE = {
         "short": 0.76,
         "extended": 1.0
       },
-      "source": "nypost.com",
-      "url": "https://nypost.com/2026/12/29/world-news/cuba-weighs-military-strike-against-us-as-iran-urges-havana-to-retaliate-for-trump-bombing-drone-facility/",
-      "published_at": "2026-12-30T01:30:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.4,
-        "short": 4.9,
-        "extended": 8.4
-      }
-    },
-    {
-      "id": "8af61e807504e893",
-      "name": "משרידי משטר אסד , דרך הזיקה לאיראן : התעצמות חיזבאללה ואיום הנשק הכימי",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "8af61e807504e893",
-      "strength": 0.45,
-      "reliability": 0.74,
-      "freshness": 0.495,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "ynet.co.il",
-      "url": "https://www.ynet.co.il/news/article/hjjggvbfxe",
-      "published_at": "2026-12-30T00:15:00Z",
+      "source": "caribbeanherald.com",
+      "url": "http://www.caribbeanherald.com/news/279533103/absolutely-no-justification-iran-slams-us-strikes-on-cuba-at-unsc",
+      "published_at": "2026-12-30T09:00:00Z",
       "active": true,
       "computed": {
         "immediate": 1.3,
-        "short": 4.3,
-        "extended": 7.3
+        "short": 4.4,
+        "extended": 7.5
       }
     },
     {
-      "id": "7aed55ad8078fb22",
-      "name": "Trump weighs fresh military action against Iran in coming weeks , reports Axios",
+      "id": "80d16b6689bb71f9",
+      "name": "Iran Says US Attack on Cuba Reveals Washington Desperation",
       "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
       "category": "regional_escalation",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "7aed55ad8078fb22",
+      "dependency_group": "80d16b6689bb71f9",
       "strength": 0.4,
       "reliability": 0.56,
-      "freshness": 0.708,
+      "freshness": 0.348,
       "max_effect": {
         "immediate": 20,
         "short": 34,
@@ -435,86 +249,18 @@ window.MAGEN_STATE = {
         "short": 0.76,
         "extended": 1.0
       },
-      "source": "middleeaststar.com",
-      "url": "http://www.middleeaststar.com/news/279532428/trump-weighs-fresh-military-action-against-iran-in-coming-weeks-reports-axios",
-      "published_at": "2026-12-30T01:30:00Z",
+      "source": "voiceofvienna.org",
+      "url": "https://voiceofvienna.org/iran-says-us-attack-on-cuba-reveals-washingtons-desperation/",
+      "published_at": "2026-12-30T06:15:00Z",
       "active": true,
       "computed": {
-        "immediate": 1.2,
-        "short": 4.1,
-        "extended": 7.0
-      }
-    },
-    {
-      "id": "e8648a699139b8f3",
-      "name": "Was Cuba enriching uranium too ?: Iranian leaders slam US strikes , draw parallel with Tehran",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "e8648a699139b8f3",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.708,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "middleeaststar.com",
-      "url": "http://www.middleeaststar.com/news/279532513/was-cuba-enriching-uranium-too-iranian-leaders-slam-us-strikes-draw-parallel-with-tehran",
-      "published_at": "2026-12-30T01:30:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.2,
-        "short": 4.1,
-        "extended": 7.0
-      }
-    },
-    {
-      "id": "8318a2dc2665343b",
-      "name": "עוד תקיפה באיראן תהיה הצלחה מבצעית שתוביל שוב לכישלון",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "8318a2dc2665343b",
-      "strength": 0.4,
-      "reliability": 0.74,
-      "freshness": 0.495,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "ynet.co.il",
-      "url": "https://www.ynet.co.il/news/article/sjqgtcwgqx",
-      "published_at": "2026-12-30T00:15:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.1,
-        "short": 3.8,
-        "extended": 6.4
+        "immediate": 0.6,
+        "short": 2.0,
+        "extended": 3.4
       }
     }
   ],
   "history": [
-    {
-      "timestamp": "2026-08-14T22:11:26.832525Z",
-      "immediate": 4,
-      "short": 13,
-      "extended": 21
-    },
     {
       "timestamp": "2026-08-14T22:43:42.811125Z",
       "immediate": 3,
@@ -6556,17 +6302,23 @@ window.MAGEN_STATE = {
       "immediate": 57,
       "short": 51,
       "extended": 35
+    },
+    {
+      "timestamp": "2026-12-30T09:56:39.606158Z",
+      "immediate": 34,
+      "short": 34,
+      "extended": 30
     }
   ],
   "health": {
     "pipeline": "ok",
     "message": "האיסוף הושלם והנתונים מוצגים.",
-    "last_success": "2026-12-30T02:42:28.448600Z",
+    "last_success": "2026-12-30T09:56:39.606158Z",
     "sources": {
       "gdelt": {
         "ok": true,
         "items": 150,
-        "relevant": 14
+        "relevant": 6
       },
       "manual": {
         "ok": true,
