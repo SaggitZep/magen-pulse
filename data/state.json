@@ -1,31 +1,31 @@
 {
   "schema_version": 4,
   "mode": "live",
-  "generated_at": "2026-12-30T09:56:39.606158Z",
+  "generated_at": "2026-12-30T17:35:50.529089Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
       "score": 34,
-      "low": 22,
-      "high": 46,
-      "confidence": 72,
+      "low": 21,
+      "high": 47,
+      "confidence": 68,
       "status": "מוגבר"
     },
     "short": {
       "label": "6 שעות",
       "score": 34,
-      "low": 22,
-      "high": 46,
-      "confidence": 71,
+      "low": 21,
+      "high": 47,
+      "confidence": 68,
       "status": "מוגבר"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 30,
-      "low": 18,
+      "score": 29,
+      "low": 16,
       "high": 42,
-      "confidence": 70,
+      "confidence": 67,
       "status": "מוגבר"
     }
   },
@@ -35,55 +35,55 @@
     "expected": 2
   },
   "velocity": {
-    "level": "ירידה",
-    "points_60m": -23
+    "level": "יציב",
+    "points_60m": 0
   },
   "changes": [
     {
-      "time": "11:30",
-      "text": "Israeli intelligence warned Trump in 2025 of Iranian drones in Cuba , US intelligence uncorroborated : Report",
-      "impact": "השפעה מיידית מחושבת: +25.2",
+      "time": "19:15",
+      "text": "Trump saw Israeli intelligence that Iran gave drones to Cuba to attack Mar - a - Lago : reports",
+      "impact": "השפעה מיידית מחושבת: +25.9",
       "direction": "up",
-      "source": "iranherald.com",
-      "signal_id": "31478fa22d9730fe"
+      "source": "wjla.com",
+      "signal_id": "904e9a42d1a70e0a"
     },
     {
-      "time": "11:15",
-      "text": "Trump a primit informații despre drone iraniene în Cuba de la serviciile secrete israeliene",
-      "impact": "השפעה מיידית מחושבת: +23.4",
+      "time": "19:00",
+      "text": "Israelul a avertizat SUA că Iranul ar putea furniza Cubei drone capabile să lovească ținte americane",
+      "impact": "השפעה מיידית מחושבת: +24.1",
       "direction": "up",
-      "source": "adevarul.ro",
-      "signal_id": "f5c845c3752c74a6"
+      "source": "forbes.ro",
+      "signal_id": "661011c784e319a4"
     },
     {
-      "time": "11:00",
-      "text": "Inteligência de Israel alertou Trump sobre supostos drones iranianos em Cuba , diz mídia",
-      "impact": "השפעה מיידית מחושבת: +21.8",
+      "time": "18:00",
+      "text": "Trump recebeu informaes dos serviços secretos de Israel sobre alegada ameaça de drones iranianos a partir de Cuba",
+      "impact": "השפעה מיידית מחושבת: +18.1",
       "direction": "up",
-      "source": "noticiabrasil.net.br",
-      "signal_id": "dda3305010843035"
+      "source": "executivedigest.sapo.pt",
+      "signal_id": "cbec538593d5939f"
     },
     {
-      "time": "11:00",
-      "text": "Drone iraniene în Cuba , cu Mar - a - Lago în vizor ? Avertismentul pe care Israelul i l - ar fi transmis lui Trump",
-      "impact": "השפעה מיידית מחושבת: +21.8",
+      "time": "17:15",
+      "text": "MAR - A - LAGO WARNING : Israeli Intelligence Flagged Possible Iranian Drone Threat From Cuba , Report Says",
+      "impact": "השפעה מיידית מחושבת: +15.9",
       "direction": "up",
-      "source": "jurnalul.ro",
-      "signal_id": "098c86ae701573e1"
+      "source": "theyeshivaworld.com",
+      "signal_id": "4e19f6ec47f63f1c"
     }
   ],
   "signals": [
     {
-      "id": "31478fa22d9730fe",
-      "name": "Israeli intelligence warned Trump in 2025 of Iranian drones in Cuba , US intelligence uncorroborated : Report",
+      "id": "904e9a42d1a70e0a",
+      "name": "Trump saw Israeli intelligence that Iran gave drones to Cuba to attack Mar - a - Lago : reports",
       "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
       "category": "direct_intent",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "31478fa22d9730fe",
+      "dependency_group": "904e9a42d1a70e0a",
       "strength": 0.58,
       "reliability": 0.56,
-      "freshness": 0.881,
+      "freshness": 0.906,
       "max_effect": {
         "immediate": 88,
         "short": 78,
@@ -94,27 +94,27 @@
         "short": 0.88,
         "extended": 0.56
       },
-      "source": "iranherald.com",
-      "url": "http://www.iranherald.com/news/279533005/israeli-intelligence-warned-trump-in-2025-of-iranian-drones-in-cuba-us-intelligence-uncorroborated-report",
-      "published_at": "2026-12-30T09:30:00Z",
+      "source": "wjla.com",
+      "url": "https://wjla.com/news/nation-world/trump-saw-israeli-intelligence-that-iran-gave-drones-to-cuba-to-attack-mar-a-lago-report-reuters-china-russia-israel-rrt",
+      "published_at": "2026-12-30T17:15:00Z",
       "active": true,
       "computed": {
-        "immediate": 25.2,
-        "short": 19.6,
-        "extended": 8.3
+        "immediate": 25.9,
+        "short": 20.2,
+        "extended": 8.6
       }
     },
     {
-      "id": "f5c845c3752c74a6",
-      "name": "Trump a primit informații despre drone iraniene în Cuba de la serviciile secrete israeliene",
+      "id": "661011c784e319a4",
+      "name": "Israelul a avertizat SUA că Iranul ar putea furniza Cubei drone capabile să lovească ținte americane",
       "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
       "category": "direct_intent",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "f5c845c3752c74a6",
+      "dependency_group": "661011c784e319a4",
       "strength": 0.58,
       "reliability": 0.56,
-      "freshness": 0.82,
+      "freshness": 0.843,
       "max_effect": {
         "immediate": 88,
         "short": 78,
@@ -125,27 +125,27 @@
         "short": 0.88,
         "extended": 0.56
       },
-      "source": "adevarul.ro",
-      "url": "https://adevarul.ro/stiri-externe/sua/trump-a-primit-informatii-despre-drone-iraniene-in-2582726.html",
-      "published_at": "2026-12-30T09:15:00Z",
+      "source": "forbes.ro",
+      "url": "https://www.forbes.ro/israelul-a-avertizat-sua-ca-iranul-ar-putea-furniza-cubei-drone-capabile-sa-loveasca-tinte-americane-539973",
+      "published_at": "2026-12-30T17:00:00Z",
       "active": true,
       "computed": {
-        "immediate": 23.4,
-        "short": 18.3,
-        "extended": 7.8
+        "immediate": 24.1,
+        "short": 18.8,
+        "extended": 8.0
       }
     },
     {
-      "id": "dda3305010843035",
-      "name": "Inteligência de Israel alertou Trump sobre supostos drones iranianos em Cuba , diz mídia",
+      "id": "cbec538593d5939f",
+      "name": "Trump recebeu informaes dos serviços secretos de Israel sobre alegada ameaça de drones iranianos a partir de Cuba",
       "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
       "category": "direct_intent",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "dda3305010843035",
+      "dependency_group": "cbec538593d5939f",
       "strength": 0.58,
       "reliability": 0.56,
-      "freshness": 0.764,
+      "freshness": 0.634,
       "max_effect": {
         "immediate": 88,
         "short": 78,
@@ -156,27 +156,27 @@
         "short": 0.88,
         "extended": 0.56
       },
-      "source": "noticiabrasil.net.br",
-      "url": "https://noticiabrasil.net.br/20261230/inteligencia-de-israel-alertou-trump-sobre-supostos-drones-iranianos-em-cuba-diz-midia-57493758.html",
-      "published_at": "2026-12-30T09:00:00Z",
+      "source": "executivedigest.sapo.pt",
+      "url": "https://executivedigest.sapo.pt/trump-recebeu-informacoes-dos-servicos-secretos-de-israel-sobre-alegada-ameaca-de-drones-iranianos-a-partir-de-cuba/",
+      "published_at": "2026-12-30T16:00:00Z",
       "active": true,
       "computed": {
-        "immediate": 21.8,
-        "short": 17.0,
-        "extended": 7.2
+        "immediate": 18.1,
+        "short": 14.1,
+        "extended": 6.0
       }
     },
     {
-      "id": "098c86ae701573e1",
-      "name": "Drone iraniene în Cuba , cu Mar - a - Lago în vizor ? Avertismentul pe care Israelul i l - ar fi transmis lui Trump",
+      "id": "4e19f6ec47f63f1c",
+      "name": "MAR - A - LAGO WARNING : Israeli Intelligence Flagged Possible Iranian Drone Threat From Cuba , Report Says",
       "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
       "category": "direct_intent",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "098c86ae701573e1",
-      "strength": 0.58,
+      "dependency_group": "4e19f6ec47f63f1c",
+      "strength": 0.63,
       "reliability": 0.56,
-      "freshness": 0.764,
+      "freshness": 0.511,
       "max_effect": {
         "immediate": 88,
         "short": 78,
@@ -187,86 +187,142 @@
         "short": 0.88,
         "extended": 0.56
       },
-      "source": "jurnalul.ro",
-      "url": "https://jurnalul.ro/stiri/externe/drone-iraniene-cuba-mar-a-lago-vizor-avertisment-israelul-transmis-trump-1053416.html",
-      "published_at": "2026-12-30T09:00:00Z",
+      "source": "theyeshivaworld.com",
+      "url": "https://www.theyeshivaworld.com/news/israel-news/2643081/mar-a-lago-warning-israeli-intelligence-flagged-possible-iranian-drone-threat-from-cuba-report-says.html",
+      "published_at": "2026-12-30T15:15:00Z",
       "active": true,
       "computed": {
-        "immediate": 21.8,
-        "short": 17.0,
-        "extended": 7.2
+        "immediate": 15.9,
+        "short": 12.4,
+        "extended": 5.2
       }
     },
     {
-      "id": "4643d272c7e6e962",
-      "name": "Absolutely no justification : Iran slams US strikes on Cuba at UNSC",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
+      "id": "ff779f501f968cc8",
+      "name": "ההדלפה מהוואנה , המודיעין הישראלי והחשד האיראני : מאחורי התקיפה בקובה",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "4643d272c7e6e962",
-      "strength": 0.4,
+      "dependency_group": "ff779f501f968cc8",
+      "strength": 0.5,
       "reliability": 0.56,
-      "freshness": 0.764,
+      "freshness": 0.413,
       "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
       },
       "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
       },
-      "source": "caribbeanherald.com",
-      "url": "http://www.caribbeanherald.com/news/279533103/absolutely-no-justification-iran-slams-us-strikes-on-cuba-at-unsc",
-      "published_at": "2026-12-30T09:00:00Z",
+      "source": "walla.co.il:443",
+      "url": "https://www.walla.co.il:443/news/world/383968662",
+      "published_at": "2026-12-30T14:30:00Z",
       "active": true,
       "computed": {
-        "immediate": 1.3,
-        "short": 4.4,
-        "extended": 7.5
-      }
-    },
-    {
-      "id": "80d16b6689bb71f9",
-      "name": "Iran Says US Attack on Cuba Reveals Washington Desperation",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "80d16b6689bb71f9",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.348,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "voiceofvienna.org",
-      "url": "https://voiceofvienna.org/iran-says-us-attack-on-cuba-reveals-washingtons-desperation/",
-      "published_at": "2026-12-30T06:15:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 0.6,
-        "short": 2.0,
+        "immediate": 10.2,
+        "short": 7.9,
         "extended": 3.4
+      }
+    },
+    {
+      "id": "dfe90734e07ef6dc",
+      "name": "Reuters : Israel advarte Trump om at Iran hadde levert droner til Cuba",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "dfe90734e07ef6dc",
+      "strength": 0.58,
+      "reliability": 0.56,
+      "freshness": 0.333,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "bt.no",
+      "url": "https://www.bt.no/utenriks/i/Lo1woP/reuters-israel-advarte-trump-om-at-iran-hadde-levert-droner-til-cuba",
+      "published_at": "2026-12-30T13:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 9.5,
+        "short": 7.4,
+        "extended": 3.1
+      }
+    },
+    {
+      "id": "11836f5671f67553",
+      "name": "Iran Tells Cuba Not to Fear United States After Air Strikes – NaturalNews . com",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "11836f5671f67553",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.549,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-30-iran-tells-cuba-dont-fear-united-states.html",
+      "published_at": "2026-12-30T15:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.9,
+        "short": 3.2,
+        "extended": 5.4
+      }
+    },
+    {
+      "id": "002544466347d0d8",
+      "name": "Iran claims tankers hit mines and caught fire near Strait of Hormuz ; warns shipping firms",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "002544466347d0d8",
+      "strength": 0.45,
+      "reliability": 0.56,
+      "freshness": 0.413,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "theuknews.com",
+      "url": "http://www.theuknews.com/news/279533316/iran-claims-tankers-hit-mines-and-caught-fire-near-strait-of-hormuz-warns-shipping-firms",
+      "published_at": "2026-12-30T14:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.8,
+        "short": 2.7,
+        "extended": 4.6
       }
     }
   ],
   "history": [
-    {
-      "timestamp": "2026-08-14T22:43:42.811125Z",
-      "immediate": 3,
-      "short": 11,
-      "extended": 19
-    },
     {
       "timestamp": "2026-08-14T23:03:38.526935Z",
       "immediate": 3,
@@ -6308,17 +6364,23 @@
       "immediate": 34,
       "short": 34,
       "extended": 30
+    },
+    {
+      "timestamp": "2026-12-30T17:35:50.529089Z",
+      "immediate": 34,
+      "short": 34,
+      "extended": 29
     }
   ],
   "health": {
     "pipeline": "ok",
     "message": "האיסוף הושלם והנתונים מוצגים.",
-    "last_success": "2026-12-30T09:56:39.606158Z",
+    "last_success": "2026-12-30T17:35:50.529089Z",
     "sources": {
       "gdelt": {
         "ok": true,
         "items": 150,
-        "relevant": 6
+        "relevant": 8
       },
       "manual": {
         "ok": true,
