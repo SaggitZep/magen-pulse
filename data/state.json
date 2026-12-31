@@ -1,396 +1,46 @@
 {
   "schema_version": 4,
-  "mode": "live",
-  "generated_at": "2026-12-31T03:37:23.289390Z",
+  "mode": "degraded",
+  "generated_at": "2026-12-31T11:37:35.404098Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
-      "score": 34,
-      "low": 22,
-      "high": 46,
-      "confidence": 71,
-      "status": "מוגבר"
+      "score": 0,
+      "low": 0,
+      "high": 22,
+      "confidence": 18,
+      "status": "לא זוהה אות חריג"
     },
     "short": {
       "label": "6 שעות",
-      "score": 34,
-      "low": 22,
-      "high": 46,
-      "confidence": 71,
-      "status": "מוגבר"
+      "score": 0,
+      "low": 0,
+      "high": 22,
+      "confidence": 18,
+      "status": "לא זוהה אות חריג"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 33,
-      "low": 21,
-      "high": 45,
-      "confidence": 71,
-      "status": "מוגבר"
+      "score": 0,
+      "low": 0,
+      "high": 22,
+      "confidence": 18,
+      "status": "לא זוהה אות חריג"
     }
   },
   "coverage": {
-    "percent": 100,
-    "available": 2,
+    "percent": 50,
+    "available": 1,
     "expected": 2
   },
   "velocity": {
-    "level": "זינוק חריג",
-    "points_60m": 24
+    "level": "ירידה",
+    "points_60m": -34
   },
-  "changes": [
-    {
-      "time": "05:00",
-      "text": "Iran Retains 70 % Missile Stockpile Despite US - Israeli Strikes , Intelligence Reveals",
-      "impact": "השפעה מיידית מחושבת: +23.9",
-      "direction": "up",
-      "source": "gulfnews.com",
-      "signal_id": "c50f5214b2fa1c9c"
-    },
-    {
-      "time": "04:00",
-      "text": "Netanyahu denies knowledge of Israeli intelligence sharing on alleged Iranian drone threat from Cuba",
-      "impact": "השפעה מיידית מחושבת: +19.5",
-      "direction": "up",
-      "source": "news.webindia123.com",
-      "signal_id": "a5f591466c3b893a"
-    },
-    {
-      "time": "05:00",
-      "text": "Trump mulls new attacks on Iran , Axios and NYT report",
-      "impact": "השפעה מיידית מחושבת: +1.4",
-      "direction": "up",
-      "source": "freemalaysiatoday.com",
-      "signal_id": "334a77e79e6a6c01"
-    },
-    {
-      "time": "05:00",
-      "text": "ISW : Iran Calibrating Strait of Hormuz Shipping Attacks to Pressure US",
-      "impact": "השפעה מיידית מחושבת: +1.4",
-      "direction": "up",
-      "source": "newsroomamerica.com",
-      "signal_id": "d1d17985bf04150a"
-    }
-  ],
-  "signals": [
-    {
-      "id": "c50f5214b2fa1c9c",
-      "name": "Iran Retains 70 % Missile Stockpile Despite US - Israeli Strikes , Intelligence Reveals",
-      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
-      "category": "direct_intent",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "c50f5214b2fa1c9c",
-      "strength": 0.58,
-      "reliability": 0.56,
-      "freshness": 0.837,
-      "max_effect": {
-        "immediate": 88,
-        "short": 78,
-        "extended": 52
-      },
-      "relevance": {
-        "immediate": 1.0,
-        "short": 0.88,
-        "extended": 0.56
-      },
-      "source": "gulfnews.com",
-      "url": "https://gulfnews.com/world/mena/iran-retains-70-of-missile-stockpiles-despite-us-israeli-strikes-intelligence-report-says-1.500801113",
-      "published_at": "2026-12-31T03:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 23.9,
-        "short": 18.7,
-        "extended": 7.9
-      }
-    },
-    {
-      "id": "a5f591466c3b893a",
-      "name": "Netanyahu denies knowledge of Israeli intelligence sharing on alleged Iranian drone threat from Cuba",
-      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
-      "category": "direct_intent",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "a5f591466c3b893a",
-      "strength": 0.63,
-      "reliability": 0.56,
-      "freshness": 0.629,
-      "max_effect": {
-        "immediate": 88,
-        "short": 78,
-        "extended": 52
-      },
-      "relevance": {
-        "immediate": 1.0,
-        "short": 0.88,
-        "extended": 0.56
-      },
-      "source": "news.webindia123.com",
-      "url": "https://news.webindia123.com/news/Articles/World/20261231/4538768.html",
-      "published_at": "2026-12-31T02:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 19.5,
-        "short": 15.2,
-        "extended": 6.5
-      }
-    },
-    {
-      "id": "334a77e79e6a6c01",
-      "name": "Trump mulls new attacks on Iran , Axios and NYT report",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "334a77e79e6a6c01",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.837,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "freemalaysiatoday.com",
-      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/31/trump-mulls-new-attacks-on-iran-axios-and-nyt-report",
-      "published_at": "2026-12-31T03:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.4,
-        "short": 4.8,
-        "extended": 8.2
-      }
-    },
-    {
-      "id": "d1d17985bf04150a",
-      "name": "ISW : Iran Calibrating Strait of Hormuz Shipping Attacks to Pressure US",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "d1d17985bf04150a",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.837,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "newsroomamerica.com",
-      "url": "https://newsroomamerica.com/a/LYk4pFvhrG6wCEOZRdIff2Tw93I/isw-iran-calibrating-strait-of-hormuz-shipping-attacks-to-pressure-us.html",
-      "published_at": "2026-12-31T03:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.4,
-        "short": 4.8,
-        "extended": 8.2
-      }
-    },
-    {
-      "id": "63dc59ae2d9995f1",
-      "name": "Trump , Aides Weigh New Strikes Against Iran",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "63dc59ae2d9995f1",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.837,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "newser.com",
-      "url": "https://www.newser.com/story/402526/trump-aides-weigh-new-strikes-against-iran.html",
-      "published_at": "2026-12-31T03:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.4,
-        "short": 4.8,
-        "extended": 8.2
-      }
-    },
-    {
-      "id": "107c3bffeb51cd5b",
-      "name": "Trump aides meet at Mar - a - Lago to discuss next steps on Iran , possible military action : Report",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "107c3bffeb51cd5b",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.837,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "moneycontrol.com",
-      "url": "https://www.moneycontrol.com/world/trump-s-aides-meet-at-mar-a-lago-to-discuss-next-steps-on-iran-possible-military-action-report-article-14114152.html",
-      "published_at": "2026-12-31T03:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.4,
-        "short": 4.8,
-        "extended": 8.2
-      }
-    },
-    {
-      "id": "661157c782662bd5",
-      "name": "Tucker Carlson claims US may launch fresh strikes on Iran amid Axios reports of Trump convening security meeting",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "661157c782662bd5",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.629,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "news.webindia123.com",
-      "url": "https://news.webindia123.com/news/Articles/World/20261231/4538766.html",
-      "published_at": "2026-12-31T02:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.1,
-        "short": 3.6,
-        "extended": 6.2
-      }
-    },
-    {
-      "id": "6d5099be6aafb891",
-      "name": "Trump holds Cabinet meeting at Mar - a - Lago weighing Iran strike",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "6d5099be6aafb891",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.629,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "nypost.com",
-      "url": "https://nypost.com/2026/12/30/us-news/trump-holds-cabinet-meeting-at-mar-a-lago-weighing-iran-strike/",
-      "published_at": "2026-12-31T02:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.1,
-        "short": 3.6,
-        "extended": 6.2
-      }
-    },
-    {
-      "id": "1344c7050f9952c3",
-      "name": "Källor : Trump överväger nya attacker mot Iran",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "1344c7050f9952c3",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.629,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "svd.se",
-      "url": "https://www.svd.se/a/6PkL8L/kallor-trump-overvager-nya-attacker-mot-iran",
-      "published_at": "2026-12-31T02:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.1,
-        "short": 3.6,
-        "extended": 6.2
-      }
-    },
-    {
-      "id": "7c5dfcdc1d9e019a",
-      "name": "Trump weighs resuming major Iran strikes in days as security team meets",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "7c5dfcdc1d9e019a",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.355,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "investinglive.com",
-      "url": "https://investinglive.com/commodities/trump-weighs-resuming-major-iran-strikes-in-days-as-security-team-meets/",
-      "published_at": "2026-12-31T00:00:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 0.6,
-        "short": 2.1,
-        "extended": 3.5
-      }
-    }
-  ],
+  "changes": [],
+  "signals": [],
   "history": [
-    {
-      "timestamp": "2026-08-14T23:57:29.633632Z",
-      "immediate": 4,
-      "short": 12,
-      "extended": 19
-    },
     {
       "timestamp": "2026-08-15T01:45:06.341202Z",
       "immediate": 4,
@@ -6432,17 +6082,23 @@
       "immediate": 34,
       "short": 34,
       "extended": 33
+    },
+    {
+      "timestamp": "2026-12-31T11:37:35.404098Z",
+      "immediate": 0,
+      "short": 0,
+      "extended": 0
     }
   ],
   "health": {
-    "pipeline": "ok",
-    "message": "האיסוף הושלם והנתונים מוצגים.",
+    "pipeline": "degraded",
+    "message": "מקור האיסוף הזמני לא ענה ואין אותות עדכניים להצגה.",
     "last_success": "2026-12-31T03:37:23.289390Z",
     "sources": {
       "gdelt": {
-        "ok": true,
-        "items": 150,
-        "relevant": 10
+        "ok": false,
+        "error": "HTTP Error 429: Too Many Requests",
+        "carried_forward": 0
       },
       "manual": {
         "ok": true,
