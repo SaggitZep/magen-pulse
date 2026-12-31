@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "mode": "degraded",
-  "generated_at": "2026-12-31T11:37:35.404098Z",
+  "generated_at": "2026-12-31T19:02:36.409471Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
@@ -35,18 +35,12 @@
     "expected": 2
   },
   "velocity": {
-    "level": "ירידה",
-    "points_60m": -34
+    "level": "יציב",
+    "points_60m": 0
   },
   "changes": [],
   "signals": [],
   "history": [
-    {
-      "timestamp": "2026-08-15T01:45:06.341202Z",
-      "immediate": 4,
-      "short": 15,
-      "extended": 24
-    },
     {
       "timestamp": "2026-08-15T02:42:27.166736Z",
       "immediate": 4,
@@ -6085,6 +6079,12 @@
     },
     {
       "timestamp": "2026-12-31T11:37:35.404098Z",
+      "immediate": 0,
+      "short": 0,
+      "extended": 0
+    },
+    {
+      "timestamp": "2026-12-31T19:02:36.409471Z",
       "immediate": 0,
       "short": 0,
       "extended": 0
