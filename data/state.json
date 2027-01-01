@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "mode": "degraded",
-  "generated_at": "2027-01-01T00:22:58.714771Z",
+  "generated_at": "2027-01-01T07:27:01.378798Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
@@ -41,12 +41,6 @@
   "changes": [],
   "signals": [],
   "history": [
-    {
-      "timestamp": "2026-08-15T03:24:49.940165Z",
-      "immediate": 3,
-      "short": 11,
-      "extended": 18
-    },
     {
       "timestamp": "2026-08-15T04:06:17.913808Z",
       "immediate": 3,
@@ -6085,6 +6079,12 @@
     },
     {
       "timestamp": "2027-01-01T00:22:58.714771Z",
+      "immediate": 0,
+      "short": 0,
+      "extended": 0
+    },
+    {
+      "timestamp": "2027-01-01T07:27:01.378798Z",
       "immediate": 0,
       "short": 0,
       "extended": 0
