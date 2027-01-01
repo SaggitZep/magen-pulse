@@ -1,52 +1,607 @@
 window.MAGEN_STATE = {
   "schema_version": 4,
-  "mode": "degraded",
-  "generated_at": "2027-01-01T07:27:01.378798Z",
+  "mode": "live",
+  "generated_at": "2027-01-01T15:59:27.375990Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
-      "score": 0,
-      "low": 0,
-      "high": 22,
-      "confidence": 18,
-      "status": "לא זוהה אות חריג"
+      "score": 19,
+      "low": 6,
+      "high": 32,
+      "confidence": 68,
+      "status": "נמוך"
     },
     "short": {
       "label": "6 שעות",
-      "score": 0,
-      "low": 0,
-      "high": 22,
-      "confidence": 18,
-      "status": "לא זוהה אות חריג"
+      "score": 29,
+      "low": 16,
+      "high": 42,
+      "confidence": 68,
+      "status": "מוגבר"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 0,
-      "low": 0,
-      "high": 22,
-      "confidence": 18,
-      "status": "לא זוהה אות חריג"
+      "score": 34,
+      "low": 21,
+      "high": 47,
+      "confidence": 68,
+      "status": "מוגבר"
     }
   },
   "coverage": {
-    "percent": 50,
-    "available": 1,
+    "percent": 100,
+    "available": 2,
     "expected": 2
   },
   "velocity": {
-    "level": "יציב",
-    "points_60m": 0
+    "level": "זינוק חריג",
+    "points_60m": 19
   },
-  "changes": [],
-  "signals": [],
-  "history": [
+  "changes": [
     {
-      "timestamp": "2026-08-15T04:06:17.913808Z",
-      "immediate": 3,
-      "short": 10,
-      "extended": 17
+      "time": "15:00",
+      "text": "Iran Calls Alleged Drone Transfers To Cuba An  Absolute Lie  After Trump Confirms Israeli Briefing On Mar - a - Lago Threat .",
+      "impact": "השפעה מיידית מחושבת: +13.2",
+      "direction": "up",
+      "source": "ibtimes.com",
+      "signal_id": "04861c72a4dbf65f"
     },
+    {
+      "time": "17:30",
+      "text": "Trump says no  imminent  plans to strike Iran but warns regime is  misbehaving",
+      "impact": "השפעה מיידית מחושבת: +2.4",
+      "direction": "up",
+      "source": "wdsu.com",
+      "signal_id": "b08365f639bd5f9e"
+    },
+    {
+      "time": "17:30",
+      "text": "Nothing imminent  planned against Iran , Trump says after reports he was weighing strikes – Ghanamma . com",
+      "impact": "השפעה מיידית מחושבת: +2.2",
+      "direction": "up",
+      "source": "ghanamma.com",
+      "signal_id": "3f97556a8b53c37f"
+    },
+    {
+      "time": "17:00",
+      "text": "Iran strikes : Trump says nothing imminent , Tehran ready",
+      "impact": "השפעה מיידית מחושבת: +1.9",
+      "direction": "up",
+      "source": "newdelhitimes.com",
+      "signal_id": "567f05152eb2f1e7"
+    }
+  ],
+  "signals": [
+    {
+      "id": "04861c72a4dbf65f",
+      "name": "Iran Calls Alleged Drone Transfers To Cuba An  Absolute Lie  After Trump Confirms Israeli Briefing On Mar - a - Lago Threat .",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "04861c72a4dbf65f",
+      "strength": 0.63,
+      "reliability": 0.56,
+      "freshness": 0.425,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "ibtimes.com",
+      "url": "https://www.ibtimes.com/iran-denies-supplying-cuba-drones-trump-intelligence-briefing-3811482",
+      "published_at": "2027-01-01T13:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 13.2,
+        "short": 10.3,
+        "extended": 4.4
+      }
+    },
+    {
+      "id": "b08365f639bd5f9e",
+      "name": "Trump says no  imminent  plans to strike Iran but warns regime is  misbehaving",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "b08365f639bd5f9e",
+      "strength": 0.65,
+      "reliability": 0.56,
+      "freshness": 0.869,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "wdsu.com",
+      "url": "https://www.wdsu.com/article/trump-iran-stikes-plan-warns-misbehaviour/74826355",
+      "published_at": "2027-01-01T15:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 2.4,
+        "short": 8.2,
+        "extended": 13.9
+      }
+    },
+    {
+      "id": "3f97556a8b53c37f",
+      "name": "Nothing imminent  planned against Iran , Trump says after reports he was weighing strikes – Ghanamma . com",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "3f97556a8b53c37f",
+      "strength": 0.6,
+      "reliability": 0.56,
+      "freshness": 0.869,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/01/nothing-imminent-planned-against-iran-trump-says-after-reports-he-was-weighing-strikes/",
+      "published_at": "2027-01-01T15:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 2.2,
+        "short": 7.5,
+        "extended": 12.8
+      }
+    },
+    {
+      "id": "567f05152eb2f1e7",
+      "name": "Iran strikes : Trump says nothing imminent , Tehran ready",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "567f05152eb2f1e7",
+      "strength": 0.6,
+      "reliability": 0.56,
+      "freshness": 0.753,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "newdelhitimes.com",
+      "url": "https://www.newdelhitimes.com/trump-nothing-imminent-iran-strikes-araghchi-ready-for-war-tehran-meeting/",
+      "published_at": "2027-01-01T15:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.9,
+        "short": 6.5,
+        "extended": 11.1
+      }
+    },
+    {
+      "id": "961ec407cb35d7cd",
+      "name": "Iran dismisses accusation of having provided  drones , offensive weapon to Cuba",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "961ec407cb35d7cd",
+      "strength": 0.48,
+      "reliability": 0.56,
+      "freshness": 0.869,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "prokerala.com",
+      "url": "https://www.prokerala.com/news/articles/a1856258.html",
+      "published_at": "2027-01-01T15:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.8,
+        "short": 6.0,
+        "extended": 10.3
+      }
+    },
+    {
+      "id": "48bd03d6b83a7bb4",
+      "name": "Trump Says No New Strikes on Iran Imminent as Tehran Warns of Retaliation",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "48bd03d6b83a7bb4",
+      "strength": 0.65,
+      "reliability": 0.56,
+      "freshness": 0.608,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "theepochtimes.com",
+      "url": "https://www.theepochtimes.com/world/trump-says-no-new-strikes-on-iran-imminent-as-tehran-warns-of-retaliation-6143599",
+      "published_at": "2027-01-01T14:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.7,
+        "short": 5.7,
+        "extended": 9.7
+      }
+    },
+    {
+      "id": "89044997dfe9ee17",
+      "name": "Trump says  nothing imminent  on Iran amid worries of new strikes – The Irish Times",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "89044997dfe9ee17",
+      "strength": 0.6,
+      "reliability": 0.56,
+      "freshness": 0.566,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "irishtimes.com",
+      "url": "https://www.irishtimes.com/world/us/2027/01/01/trump-say-nothing-imminent-on-iran-amid-worries-of-new-strikes/",
+      "published_at": "2027-01-01T14:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.4,
+        "short": 4.9,
+        "extended": 8.4
+      }
+    },
+    {
+      "id": "1cfe5afd80ecc29e",
+      "name": "Trump says  nothing imminent  on Iran strikes as Tehran seeks regional talks",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "1cfe5afd80ecc29e",
+      "strength": 0.6,
+      "reliability": 0.56,
+      "freshness": 0.425,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "dunyanews.tv",
+      "url": "https://dunyanews.tv/en/World/991376-trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional",
+      "published_at": "2027-01-01T13:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.1,
+        "short": 3.7,
+        "extended": 6.3
+      }
+    },
+    {
+      "id": "1f7cf23314486346",
+      "name": "Trump Says Iran  Copied My Term  as Tehran Declares Itself  Locked and Loaded  for Possible US Strikes",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "1f7cf23314486346",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.608,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "ibtimes.co.uk",
+      "url": "https://www.ibtimes.co.uk/trump-iran-locked-loaded-us-strikes-araghchi-warning-1842297",
+      "published_at": "2027-01-01T14:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.0,
+        "short": 3.5,
+        "extended": 6.0
+      }
+    },
+    {
+      "id": "713d505a7d4c36d0",
+      "name": "Iran Fortifies Pickaxe Mountain Against Potential US Military Landing",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "713d505a7d4c36d0",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.566,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "english.aawsat.com",
+      "url": "https://english.aawsat.com/world/5359179-iran-fortifies-pickaxe-mountain-against-potential-us-military-landing",
+      "published_at": "2027-01-01T14:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.0,
+        "short": 3.3,
+        "extended": 5.6
+      }
+    },
+    {
+      "id": "768641177296ca33",
+      "name": "Iran Plans Regional Summit as US Considers New Attacks",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "768641177296ca33",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.566,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "deccanchronicle.com",
+      "url": "https://www.deccanchronicle.com/west-asia/iran-plans-regional-summit-as-us-considers-new-attacks-2019138",
+      "published_at": "2027-01-01T14:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.0,
+        "short": 3.3,
+        "extended": 5.6
+      }
+    },
+    {
+      "id": "cb5fd8874d382058",
+      "name": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "cb5fd8874d382058",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.527,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "westhawaiitoday.com",
+      "url": "https://www.westhawaiitoday.com/2027/01/01/nation-world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes/",
+      "published_at": "2027-01-01T13:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.9,
+        "short": 3.1,
+        "extended": 5.2
+      }
+    },
+    {
+      "id": "f92df772c13a41d1",
+      "name": "Nothing imminent  planned against Iran , Trump says after strike reports",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "f92df772c13a41d1",
+      "strength": 0.6,
+      "reliability": 0.56,
+      "freshness": 0.369,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "kosovarja-ks.com",
+      "url": "https://www.kosovarja-ks.com/en/2027/1/nothing-imminent-planned-against-iran-trump-says-after-strike-reports/",
+      "published_at": "2027-01-01T12:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.9,
+        "short": 3.2,
+        "extended": 5.5
+      }
+    },
+    {
+      "id": "f96a5b2628ec508f",
+      "name": "Iran rejects US claims of military aid to Cuba",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "f96a5b2628ec508f",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.527,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "samaa.tv",
+      "url": "https://www.samaa.tv/2087363215-iran-rejects-us-claims-of-military-aid-to-cuba",
+      "published_at": "2027-01-01T13:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.9,
+        "short": 3.1,
+        "extended": 5.2
+      }
+    },
+    {
+      "id": "f6514e688a8afe79",
+      "name": "Suspected Iranian - Backed Attacks And Plots More Than Triple In Europe . Jewish Communities Are Now The Main Targets .",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "f6514e688a8afe79",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.425,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "ibtimes.com",
+      "url": "https://www.ibtimes.com/suspected-iran-backed-attacks-europe-jewish-targets-3811476",
+      "published_at": "2027-01-01T13:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.7,
+        "short": 2.5,
+        "extended": 4.2
+      }
+    },
+    {
+      "id": "fb2452bff5196fb6",
+      "name": "Iran prepares regional talks as threat of US strikes looms",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "fb2452bff5196fb6",
+      "strength": 0.45,
+      "reliability": 0.56,
+      "freshness": 0.369,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "dailysabah.com",
+      "url": "https://www.dailysabah.com/world/mid-east/iran-prepares-regional-talks-as-threat-of-us-strikes-looms",
+      "published_at": "2027-01-01T12:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.7,
+        "short": 2.4,
+        "extended": 4.1
+      }
+    },
+    {
+      "id": "e53a12b392b6f710",
+      "name": "Iran to host regional summit as US weighs new attacks",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "e53a12b392b6f710",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.32,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "hurriyetdailynews.com",
+      "url": "https://www.hurriyetdailynews.com/iran-to-host-regional-summit-as-us-weighs-new-attacks-231284",
+      "published_at": "2027-01-01T12:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.5,
+        "short": 1.9,
+        "extended": 3.2
+      }
+    }
+  ],
+  "history": [
     {
       "timestamp": "2026-08-15T04:48:06.745519Z",
       "immediate": 4,
@@ -6088,17 +6643,23 @@ window.MAGEN_STATE = {
       "immediate": 0,
       "short": 0,
       "extended": 0
+    },
+    {
+      "timestamp": "2027-01-01T15:59:27.375990Z",
+      "immediate": 19,
+      "short": 29,
+      "extended": 34
     }
   ],
   "health": {
-    "pipeline": "degraded",
-    "message": "מקור האיסוף הזמני לא ענה ואין אותות עדכניים להצגה.",
-    "last_success": "2026-12-31T03:37:23.289390Z",
+    "pipeline": "ok",
+    "message": "האיסוף הושלם והנתונים מוצגים.",
+    "last_success": "2027-01-01T15:59:27.375990Z",
     "sources": {
       "gdelt": {
-        "ok": false,
-        "error": "HTTP Error 429: Too Many Requests",
-        "carried_forward": 0
+        "ok": true,
+        "items": 150,
+        "relevant": 17
       },
       "manual": {
         "ok": true,
