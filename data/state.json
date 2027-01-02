@@ -1,171 +1,78 @@
 {
   "schema_version": 4,
-  "mode": "live",
-  "generated_at": "2027-01-01T22:08:41.486726Z",
+  "mode": "degraded",
+  "generated_at": "2027-01-02T02:42:28.023043Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
-      "score": 30,
-      "low": 17,
-      "high": 43,
-      "confidence": 66,
-      "status": "מוגבר"
+      "score": 1,
+      "low": 0,
+      "high": 19,
+      "confidence": 39,
+      "status": "לא זוהה אות חריג"
     },
     "short": {
       "label": "6 שעות",
-      "score": 32,
-      "low": 19,
-      "high": 45,
-      "confidence": 67,
-      "status": "מוגבר"
+      "score": 4,
+      "low": 0,
+      "high": 22,
+      "confidence": 39,
+      "status": "לא זוהה אות חריג"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 29,
-      "low": 16,
-      "high": 42,
-      "confidence": 67,
-      "status": "מוגבר"
+      "score": 7,
+      "low": 0,
+      "high": 25,
+      "confidence": 39,
+      "status": "לא זוהה אות חריג"
     }
   },
   "coverage": {
-    "percent": 100,
-    "available": 2,
+    "percent": 50,
+    "available": 1,
     "expected": 2
   },
   "velocity": {
-    "level": "עלייה מהירה",
-    "points_60m": 11
+    "level": "ירידה",
+    "points_60m": -29
   },
   "changes": [
     {
-      "time": "21:30",
-      "text": "ईरान पर फिर बरसेंगे बम ? ट्रंप ने इजरायल के पीएम आइजनकोट को मिलाया फोन , बड़े सैन्य हमले की अटकलें तेज - preparing for another major military strike on iran trump holds key discussions with israeli pm and eisenkot",
-      "impact": "השפעה מיידית מחושבת: +11.6",
-      "direction": "up",
-      "source": "jagran.com",
-      "signal_id": "e75d427fb55ed382"
-    },
-    {
-      "time": "20:45",
-      "text": "It Appears That The U . S . And Israel Are Preparing To Launch A Massive Bombing Campaign In Iran",
-      "impact": "השפעה מיידית מחושבת: +9.3",
-      "direction": "up",
-      "source": "investmentwatchblog.com",
-      "signal_id": "a86cf6cffada4827"
-    },
-    {
-      "time": "20:15",
-      "text": "Mideast : Iran tensions , Israel strikes Palestinians in Gaza",
-      "impact": "השפעה מיידית מחושבת: +8.1",
-      "direction": "up",
-      "source": "cp24.com",
-      "signal_id": "5c6c8ada7cf04abc"
-    },
-    {
       "time": "23:15",
       "text": "Trump Considers New Strikes on Iran Amid Rising Tensions and Tehran Retaliation Threats",
-      "impact": "השפעה מיידית מחושבת: +1.5",
+      "impact": "השפעה מיידית מחושבת: +0.4",
       "direction": "up",
       "source": "gulfnews.com",
       "signal_id": "c800857877611ea7"
+    },
+    {
+      "time": "23:15",
+      "text": "More Threats from Iran : Top Diplomat Says  Prepared for War  with U . S .",
+      "impact": "השפעה מיידית מחושבת: +0.4",
+      "direction": "up",
+      "source": "breitbart.com",
+      "signal_id": "e09726820cc34bfa"
+    },
+    {
+      "time": "23:15",
+      "text": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+      "impact": "השפעה מיידית מחושבת: +0.4",
+      "direction": "up",
+      "source": "theguardian.com",
+      "signal_id": "7ef0e18f819cc940"
+    },
+    {
+      "time": "23:00",
+      "text": "Britain pulls staff out of Iran as Trump weighs renewed military strikes",
+      "impact": "השפעה מיידית מחושבת: +0.3",
+      "direction": "up",
+      "source": "israelnationalnews.com",
+      "signal_id": "44bc4da2392725a9"
     }
   ],
   "signals": [
-    {
-      "id": "e75d427fb55ed382",
-      "name": "ईरान पर फिर बरसेंगे बम ? ट्रंप ने इजरायल के पीएम आइजनकोट को मिलाया फोन , बड़े सैन्य हमले की अटकलें तेज - preparing for another major military strike on iran trump holds key discussions with israeli pm and eisenkot",
-      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
-      "category": "direct_intent",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "e75d427fb55ed382",
-      "strength": 0.5,
-      "reliability": 0.56,
-      "freshness": 0.47,
-      "max_effect": {
-        "immediate": 88,
-        "short": 78,
-        "extended": 52
-      },
-      "relevance": {
-        "immediate": 1.0,
-        "short": 0.88,
-        "extended": 0.56
-      },
-      "source": "jagran.com",
-      "url": "https://www.jagran.com/world/america-preparing-for-another-major-military-strike-on-iran-trump-holds-key-discussions-with-israeli-pm-and-eisenkot-40488701.html",
-      "published_at": "2027-01-01T19:30:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 11.6,
-        "short": 9.0,
-        "extended": 3.8
-      }
-    },
-    {
-      "id": "a86cf6cffada4827",
-      "name": "It Appears That The U . S . And Israel Are Preparing To Launch A Massive Bombing Campaign In Iran",
-      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
-      "category": "direct_intent",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "a86cf6cffada4827",
-      "strength": 0.5,
-      "reliability": 0.56,
-      "freshness": 0.379,
-      "max_effect": {
-        "immediate": 88,
-        "short": 78,
-        "extended": 52
-      },
-      "relevance": {
-        "immediate": 1.0,
-        "short": 0.88,
-        "extended": 0.56
-      },
-      "source": "investmentwatchblog.com",
-      "url": "https://www.investmentwatchblog.com/it-appears-that-the-u-s-and-israel-are-preparing-to-launch-a-massive-bombing-campaign-in-iran/",
-      "published_at": "2027-01-01T18:45:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 9.3,
-        "short": 7.3,
-        "extended": 3.1
-      }
-    },
-    {
-      "id": "5c6c8ada7cf04abc",
-      "name": "Mideast : Iran tensions , Israel strikes Palestinians in Gaza",
-      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
-      "category": "direct_intent",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "5c6c8ada7cf04abc",
-      "strength": 0.5,
-      "reliability": 0.56,
-      "freshness": 0.329,
-      "max_effect": {
-        "immediate": 88,
-        "short": 78,
-        "extended": 52
-      },
-      "relevance": {
-        "immediate": 1.0,
-        "short": 0.88,
-        "extended": 0.56
-      },
-      "source": "cp24.com",
-      "url": "https://www.cp24.com/news/world/2027/01/01/iran-will-meet-with-regional-foreign-ministers-as-tensions-rise-and-other-mideast-news/",
-      "published_at": "2027-01-01T18:15:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 8.1,
-        "short": 6.3,
-        "extended": 2.7
-      }
-    },
     {
       "id": "c800857877611ea7",
       "name": "Trump Considers New Strikes on Iran Amid Rising Tensions and Tehran Retaliation Threats",
@@ -176,7 +83,7 @@
       "dependency_group": "c800857877611ea7",
       "strength": 0.45,
       "reliability": 0.56,
-      "freshness": 0.774,
+      "freshness": 0.21,
       "max_effect": {
         "immediate": 20,
         "short": 34,
@@ -192,41 +99,11 @@
       "published_at": "2027-01-01T21:15:00Z",
       "active": true,
       "computed": {
-        "immediate": 1.5,
-        "short": 5.0,
-        "extended": 8.6
-      }
-    },
-    {
-      "id": "1cfe5afd80ecc29e",
-      "name": "Trump says  nothing imminent  on Iran strikes as Tehran seeks regional talks",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "1cfe5afd80ecc29e",
-      "strength": 0.6,
-      "reliability": 0.56,
-      "freshness": 0.582,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
+        "immediate": 0.4,
+        "short": 1.4,
+        "extended": 2.3
       },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "channelnewsasia.com",
-      "url": "https://www.channelnewsasia.com/world/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks-6746091",
-      "published_at": "2027-01-01T20:15:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.5,
-        "short": 5.1,
-        "extended": 8.6
-      }
+      "carried_forward": true
     },
     {
       "id": "e09726820cc34bfa",
@@ -238,7 +115,7 @@
       "dependency_group": "e09726820cc34bfa",
       "strength": 0.45,
       "reliability": 0.56,
-      "freshness": 0.774,
+      "freshness": 0.21,
       "max_effect": {
         "immediate": 20,
         "short": 34,
@@ -254,41 +131,11 @@
       "published_at": "2027-01-01T21:15:00Z",
       "active": true,
       "computed": {
-        "immediate": 1.5,
-        "short": 5.0,
-        "extended": 8.6
-      }
-    },
-    {
-      "id": "b08365f639bd5f9e",
-      "name": "Trump says no  imminent  plans to strike Iran but warns regime is  misbehaving",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "b08365f639bd5f9e",
-      "strength": 0.65,
-      "reliability": 0.56,
-      "freshness": 0.504,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
+        "immediate": 0.4,
+        "short": 1.4,
+        "extended": 2.3
       },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "tert.am",
-      "url": "https://tert.am/en/news/2027/01/01/President%20Donald%20Trump/4296074",
-      "published_at": "2027-01-01T19:45:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.4,
-        "short": 4.7,
-        "extended": 8.1
-      }
+      "carried_forward": true
     },
     {
       "id": "7ef0e18f819cc940",
@@ -300,7 +147,7 @@
       "dependency_group": "7ef0e18f819cc940",
       "strength": 0.4,
       "reliability": 0.56,
-      "freshness": 0.774,
+      "freshness": 0.21,
       "max_effect": {
         "immediate": 20,
         "short": 34,
@@ -316,10 +163,11 @@
       "published_at": "2027-01-01T21:15:00Z",
       "active": true,
       "computed": {
-        "immediate": 1.3,
-        "short": 4.5,
-        "extended": 7.6
-      }
+        "immediate": 0.4,
+        "short": 1.2,
+        "extended": 2.1
+      },
+      "carried_forward": true
     },
     {
       "id": "44bc4da2392725a9",
@@ -331,7 +179,7 @@
       "dependency_group": "44bc4da2392725a9",
       "strength": 0.4,
       "reliability": 0.56,
-      "freshness": 0.721,
+      "freshness": 0.196,
       "max_effect": {
         "immediate": 20,
         "short": 34,
@@ -347,143 +195,14 @@
       "published_at": "2027-01-01T21:00:00Z",
       "active": true,
       "computed": {
-        "immediate": 1.2,
-        "short": 4.2,
-        "extended": 7.1
-      }
-    },
-    {
-      "id": "6cf638691a34a181",
-      "name": "क्यूबा को ड्रोन देने के आरोपों पर भड़का ईरान , विदेश मंत्रालय ने अमेरिकी दावों को बताया सरासर झूठ - iran has denied the allegation of supplying attack drones to cuba",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "6cf638691a34a181",
-      "strength": 0.48,
-      "reliability": 0.56,
-      "freshness": 0.47,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
+        "immediate": 0.3,
+        "short": 1.1,
+        "extended": 1.9
       },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "jagran.com",
-      "url": "https://www.jagran.com/world/middle-east-iran-has-denied-the-allegation-of-supplying-attack-drones-to-cuba-40488693.html",
-      "published_at": "2027-01-01T19:30:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 1.0,
-        "short": 3.3,
-        "extended": 5.6
-      }
-    },
-    {
-      "id": "4c461aed6bbb6db0",
-      "name": "Britain evacuates staff from Iran after Donald Trump teases fresh round of US strikes",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "4c461aed6bbb6db0",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.437,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "dailymail.com",
-      "url": "https://www.dailymail.com/news/article-16406055/Britain-evacuates-staff-Iran-Donald-Trump-teases-US-strikes.html",
-      "published_at": "2027-01-01T19:15:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 0.7,
-        "short": 2.5,
-        "extended": 4.3
-      }
-    },
-    {
-      "id": "f5bdb03608c5aa6a",
-      "name": "Iran to host talks with regional powers as Trump weighs strikes",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "f5bdb03608c5aa6a",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.353,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "columbian.com",
-      "url": "https://www.columbian.com/news/2027/jan/01/iran-to-host-talks-with-regional-powers-as-trump-weighs-strikes/",
-      "published_at": "2027-01-01T18:30:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 0.6,
-        "short": 2.0,
-        "extended": 3.5
-      }
-    },
-    {
-      "id": "99e2de3b171944e8",
-      "name": "Trump narrowing window to strike Iran as Democrats take Congress",
-      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
-      "category": "regional_escalation",
-      "direction": "up",
-      "evidence_type": "report",
-      "dependency_group": "99e2de3b171944e8",
-      "strength": 0.4,
-      "reliability": 0.56,
-      "freshness": 0.353,
-      "max_effect": {
-        "immediate": 20,
-        "short": 34,
-        "extended": 44
-      },
-      "relevance": {
-        "immediate": 0.38,
-        "short": 0.76,
-        "extended": 1.0
-      },
-      "source": "ynetnews.com",
-      "url": "https://www.ynetnews.com/article/h1loqbbg7x",
-      "published_at": "2027-01-01T18:30:00Z",
-      "active": true,
-      "computed": {
-        "immediate": 0.6,
-        "short": 2.0,
-        "extended": 3.5
-      }
+      "carried_forward": true
     }
   ],
   "history": [
-    {
-      "timestamp": "2026-08-15T05:14:14.600707Z",
-      "immediate": 3,
-      "short": 10,
-      "extended": 16
-    },
     {
       "timestamp": "2026-08-15T05:47:08.034722Z",
       "immediate": 2,
@@ -6525,17 +6244,23 @@
       "immediate": 30,
       "short": 32,
       "extended": 29
+    },
+    {
+      "timestamp": "2027-01-02T02:42:28.023043Z",
+      "immediate": 1,
+      "short": 4,
+      "extended": 7
     }
   ],
   "health": {
-    "pipeline": "ok",
-    "message": "האיסוף הושלם והנתונים מוצגים.",
+    "pipeline": "degraded",
+    "message": "מקור האיסוף הזמני לא ענה; מוצגים אותות עדכניים מהעדכון האחרון.",
     "last_success": "2027-01-01T22:08:41.486726Z",
     "sources": {
       "gdelt": {
-        "ok": true,
-        "items": 150,
-        "relevant": 13
+        "ok": false,
+        "error": "HTTP Error 429: Too Many Requests",
+        "carried_forward": 4
       },
       "manual": {
         "ok": true,
