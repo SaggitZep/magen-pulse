@@ -1,89 +1,1267 @@
 window.MAGEN_STATE = {
   "schema_version": 4,
-  "mode": "degraded",
-  "generated_at": "2027-01-02T02:42:28.023043Z",
+  "mode": "live",
+  "generated_at": "2027-01-02T09:38:17.751962Z",
   "next_refresh_minutes": 10,
   "assessment": {
     "immediate": {
       "label": "60 דקות",
-      "score": 1,
-      "low": 0,
-      "high": 19,
-      "confidence": 39,
-      "status": "לא זוהה אות חריג"
+      "score": 88,
+      "low": 76,
+      "high": 100,
+      "confidence": 71,
+      "status": "קריטי"
     },
     "short": {
       "label": "6 שעות",
-      "score": 4,
-      "low": 0,
-      "high": 22,
-      "confidence": 39,
-      "status": "לא זוהה אות חריג"
+      "score": 74,
+      "low": 62,
+      "high": 86,
+      "confidence": 71,
+      "status": "גבוה"
     },
     "extended": {
       "label": "24 שעות",
-      "score": 7,
-      "low": 0,
-      "high": 25,
-      "confidence": 39,
-      "status": "לא זוהה אות חריג"
+      "score": 45,
+      "low": 33,
+      "high": 57,
+      "confidence": 71,
+      "status": "משמעותי"
     }
   },
   "coverage": {
-    "percent": 50,
-    "available": 1,
+    "percent": 100,
+    "available": 2,
     "expected": 2
   },
   "velocity": {
-    "level": "ירידה",
-    "points_60m": -29
+    "level": "זינוק חריג",
+    "points_60m": 87
   },
   "changes": [
     {
-      "time": "23:15",
-      "text": "Trump Considers New Strikes on Iran Amid Rising Tensions and Tehran Retaliation Threats",
-      "impact": "השפעה מיידית מחושבת: +0.4",
+      "time": "09:30",
+      "text": "Iran fires missiles across Middle East after US - Israeli strikes",
+      "impact": "השפעה מיידית מחושבת: +26.2",
       "direction": "up",
-      "source": "gulfnews.com",
-      "signal_id": "c800857877611ea7"
+      "source": "pakobserver.net",
+      "signal_id": "a639c2ca6cc7261b"
     },
     {
-      "time": "23:15",
-      "text": "More Threats from Iran : Top Diplomat Says  Prepared for War  with U . S .",
-      "impact": "השפעה מיידית מחושבת: +0.4",
+      "time": "09:15",
+      "text": "Iran fires missiles after new joint US - Israeli attack",
+      "impact": "השפעה מיידית מחושבת: +24.4",
       "direction": "up",
-      "source": "breitbart.com",
-      "signal_id": "e09726820cc34bfa"
+      "source": "qatar-tribune.com",
+      "signal_id": "7a6e977dd2aff44d"
     },
     {
-      "time": "23:15",
-      "text": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-      "impact": "השפעה מיידית מחושבת: +0.4",
+      "time": "11:00",
+      "text": "US , Israel launch airstrikes against Iran as Trump reignites conflict – Ghanamma . com",
+      "impact": "השפעה מיידית מחושבת: +20.5",
       "direction": "up",
-      "source": "theguardian.com",
-      "signal_id": "7ef0e18f819cc940"
+      "source": "ghanamma.com",
+      "signal_id": "02efa2048259efe1"
     },
     {
-      "time": "23:00",
-      "text": "Britain pulls staff out of Iran as Trump weighs renewed military strikes",
-      "impact": "השפעה מיידית מחושבת: +0.3",
+      "time": "11:00",
+      "text": "US Israel Iran War Live Updates : Trump Claims Mojtaba Khamenei May Have Been Killed ; Tehran Launches Retaliatory Strikes Across Middle East",
+      "impact": "השפעה מיידית מחושבת: +20.5",
       "direction": "up",
-      "source": "israelnationalnews.com",
-      "signal_id": "44bc4da2392725a9"
+      "source": "newsx.com",
+      "signal_id": "7ee949af3c134c22"
     }
   ],
   "signals": [
     {
-      "id": "c800857877611ea7",
-      "name": "Trump Considers New Strikes on Iran Amid Rising Tensions and Tehran Retaliation Threats",
+      "id": "a639c2ca6cc7261b",
+      "name": "Iran fires missiles across Middle East after US - Israeli strikes",
+      "finding": "דיווח עדכני על שיגור מאיראן לעבר ישראל. אות זה מקבל משקל מיידי גבוה גם ממקור יחיד.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "confirmed_launch",
+      "dependency_group": "a639c2ca6cc7261b",
+      "strength": 0.98,
+      "reliability": 0.56,
+      "freshness": 0.543,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "pakobserver.net",
+      "url": "https://pakobserver.net/iran-fires-missiles-across-middle-east-after-us-israeli-strikes/",
+      "published_at": "2027-01-02T07:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 26.2,
+        "short": 20.5,
+        "extended": 8.7
+      }
+    },
+    {
+      "id": "7a6e977dd2aff44d",
+      "name": "Iran fires missiles after new joint US - Israeli attack",
+      "finding": "דיווח עדכני על שיגור מאיראן לעבר ישראל. אות זה מקבל משקל מיידי גבוה גם ממקור יחיד.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "confirmed_launch",
+      "dependency_group": "7a6e977dd2aff44d",
+      "strength": 0.98,
+      "reliability": 0.56,
+      "freshness": 0.505,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "qatar-tribune.com",
+      "url": "https://www.qatar-tribune.com/article/272422/latest-news/iran-fires-missiles-after-new-joint-us-israeli-attack",
+      "published_at": "2027-01-02T07:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 24.4,
+        "short": 19.0,
+        "extended": 8.1
+      }
+    },
+    {
+      "id": "02efa2048259efe1",
+      "name": "US , Israel launch airstrikes against Iran as Trump reignites conflict – Ghanamma . com",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "02efa2048259efe1",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.833,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "ghanamma.com",
+      "url": "https://www.ghanamma.com/2027/01/02/us-israel-launch-airstrikes-against-iran-as-trump-reignites-conflict-9/",
+      "published_at": "2027-01-02T09:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 20.5,
+        "short": 16.0,
+        "extended": 6.8
+      }
+    },
+    {
+      "id": "7ee949af3c134c22",
+      "name": "US Israel Iran War Live Updates : Trump Claims Mojtaba Khamenei May Have Been Killed ; Tehran Launches Retaliatory Strikes Across Middle East",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "7ee949af3c134c22",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.833,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "newsx.com",
+      "url": "https://www.newsx.com/live-updates/us-israel-iran-war-live-updates-trump-khamenei-iran-retaliatory-strikes-301980/",
+      "published_at": "2027-01-02T09:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 20.5,
+        "short": 16.0,
+        "extended": 6.8
+      }
+    },
+    {
+      "id": "05ffc1ad8bd0a2a1",
+      "name": "U . S .- Israel attack Iran again ( January 2 , 2027 ):  What we know so far",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "05ffc1ad8bd0a2a1",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.833,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "thehindu.com",
+      "url": "https://www.thehindu.com/news/international/us-israel-attack-iran-trump-khamenei-january-2-key-updates/article71882829.ece",
+      "published_at": "2027-01-02T09:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 20.5,
+        "short": 16.0,
+        "extended": 6.8
+      }
+    },
+    {
+      "id": "0ca2270907e3426d",
+      "name": "US , Israel launch major strikes on Iran military , nuclear sites",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "0ca2270907e3426d",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.833,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "thesun.ng",
+      "url": "https://thesun.ng/us-israel-launch-major-strikes-on-irans-military-nuclear-sites/",
+      "published_at": "2027-01-02T09:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 20.5,
+        "short": 16.0,
+        "extended": 6.8
+      }
+    },
+    {
+      "id": "82b99fd1386be598",
+      "name": "U . S . And Israel Launch Strikes Against Iran | NewsRadio WHAM 1180",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "82b99fd1386be598",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.833,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "wham1180.iheart.com",
+      "url": "https://wham1180.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+      "published_at": "2027-01-02T09:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 20.5,
+        "short": 16.0,
+        "extended": 6.8
+      }
+    },
+    {
+      "id": "c2fab22d6bf95289",
+      "name": "U . S . And Israel Launch Strikes Against Iran",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "c2fab22d6bf95289",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.833,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "jetradio1400.iheart.com",
+      "url": "https://jetradio1400.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+      "published_at": "2027-01-02T09:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 20.5,
+        "short": 16.0,
+        "extended": 6.8
+      }
+    },
+    {
+      "id": "b582f9cf4cdf5105",
+      "name": "U . S . And Israel Launch Strikes Against Iran | NewsRadio 790 WAEB",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "b582f9cf4cdf5105",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.833,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "790waeb.iheart.com",
+      "url": "https://790waeb.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+      "published_at": "2027-01-02T09:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 20.5,
+        "short": 16.0,
+        "extended": 6.8
+      }
+    },
+    {
+      "id": "d38467ae4d67169a",
+      "name": "US Israel Iran War Live Updates | US Fifth Fleet infrastructure destroyed in Bahrain : IRGC | US , Israel Strikes on Iran",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "d38467ae4d67169a",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.776,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "thedailystar.net",
+      "url": "https://www.thedailystar.net/news/world/news/us-israel-launches-fresh-strikes-iran-tehran-fires-missiles-across-mideast-4375586",
+      "published_at": "2027-01-02T08:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 19.1,
+        "short": 14.9,
+        "extended": 6.3
+      }
+    },
+    {
+      "id": "73e8c09e6cdf0e35",
+      "name": "U . S . And Israel Launch Strikes Against Iran | WJBO Newsradio 1150 AM & 98 . 7 FM",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "73e8c09e6cdf0e35",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.776,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "wjbo.iheart.com",
+      "url": "https://wjbo.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+      "published_at": "2027-01-02T08:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 19.1,
+        "short": 14.9,
+        "extended": 6.3
+      }
+    },
+    {
+      "id": "9e8da60f5c09a70e",
+      "name": "Israel Launches New Strikes on Iran Missile Systems ; Tehran Claims Drone Attack on UAE Air Base",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "9e8da60f5c09a70e",
+      "strength": 0.58,
+      "reliability": 0.56,
+      "freshness": 0.583,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "arabtimesonline.com",
+      "url": "https://www.arabtimesonline.com/news/israel-launches-new-strikes-on-irans-missile-systems-tehran-claims-drone-attack-on-uae-air-base/",
+      "published_at": "2027-01-02T07:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 16.7,
+        "short": 13.0,
+        "extended": 5.5
+      }
+    },
+    {
+      "id": "4c6c75f6fa9977d0",
+      "name": "US and Israel launch wave of new strikes on Iran , reigniting Middle East war",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "4c6c75f6fa9977d0",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.626,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "thejournal.ie:443",
+      "url": "https://www.thejournal.ie:443/us-israel-launch-wave-of-new-strikes-on-iran-7272587-Jan2027/",
+      "published_at": "2027-01-02T08:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 15.4,
+        "short": 12.0,
+        "extended": 5.1
+      }
+    },
+    {
+      "id": "17a094b8c6a4265d",
+      "name": "U . S . And Israel Launch Strikes Against Iran | NewsTalk 600 KCOL",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "17a094b8c6a4265d",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.626,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "600kcol.iheart.com",
+      "url": "https://600kcol.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+      "published_at": "2027-01-02T08:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 15.4,
+        "short": 12.0,
+        "extended": 5.1
+      }
+    },
+    {
+      "id": "257f7aceee276d32",
+      "name": "U . S . And Israel Launch Strikes Against Iran | Twin Cities News Talk",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "257f7aceee276d32",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.626,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "twincitiesnewstalk.iheart.com",
+      "url": "https://twincitiesnewstalk.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+      "published_at": "2027-01-02T08:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 15.4,
+        "short": 12.0,
+        "extended": 5.1
+      }
+    },
+    {
+      "id": "70dcec400352a668",
+      "name": "U . S . And Israel Launch Strikes Against Iran | The Patriot KEIB AM 1150",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "70dcec400352a668",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.626,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "patriotla.iheart.com",
+      "url": "https://patriotla.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+      "published_at": "2027-01-02T08:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 15.4,
+        "short": 12.0,
+        "extended": 5.1
+      }
+    },
+    {
+      "id": "dbba85b72640c6da",
+      "name": "US and Israel missiles pummel Iran , which retaliates across region",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "dbba85b72640c6da",
+      "strength": 0.58,
+      "reliability": 0.56,
+      "freshness": 0.505,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "timesofmalta.com",
+      "url": "https://timesofmalta.com/article/us-israel-missiles-pummel-iran-retaliates-across-region.1139357",
+      "published_at": "2027-01-02T07:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 14.4,
+        "short": 11.3,
+        "extended": 4.8
+      }
+    },
+    {
+      "id": "aa89f623343a465b",
+      "name": "US , Israel launch new airstrikes against Iran after months - long lull in fighting",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "aa89f623343a465b",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.583,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "kxly.com",
+      "url": "https://www.kxly.com/news/national-and-world-news/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/article_8dd2eb8b-93ed-5daf-bf07-ead2672e22ee.html",
+      "published_at": "2027-01-02T07:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 14.4,
+        "short": 11.2,
+        "extended": 4.8
+      }
+    },
+    {
+      "id": "c2b4c624b18cd501",
+      "name": "U . S . And Israel Launch Strikes Against Iran | KOA 850 AM & 94 . 1 FM",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "c2b4c624b18cd501",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.583,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "koacolorado.iheart.com",
+      "url": "https://koacolorado.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+      "published_at": "2027-01-02T07:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 14.4,
+        "short": 11.2,
+        "extended": 4.8
+      }
+    },
+    {
+      "id": "2cc6c4815877ac85",
+      "name": "US , Israel launch fresh strikes on Iran , target supreme leader",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "2cc6c4815877ac85",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.543,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "dailysabah.com",
+      "url": "https://www.dailysabah.com/world/mid-east/us-israel-launch-fresh-strikes-on-iran-target-supreme-leader",
+      "published_at": "2027-01-02T07:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 13.4,
+        "short": 10.4,
+        "extended": 4.4
+      }
+    },
+    {
+      "id": "93cf0f3e8e853f59",
+      "name": "US , Israel launch fresh major offensive against Iran as Tehran vows retaliation",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "93cf0f3e8e853f59",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.543,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "pakobserver.net",
+      "url": "https://pakobserver.net/us-israel-launch-fresh-major-offensive-against-iran-as-tehran-vows-retaliation/",
+      "published_at": "2027-01-02T07:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 13.4,
+        "short": 10.4,
+        "extended": 4.4
+      }
+    },
+    {
+      "id": "e94280651dd5e7eb",
+      "name": "U . S . And Israel Launch Strikes Against Iran | PowerTalk 1360 KFIV",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "e94280651dd5e7eb",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.543,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "powertalk1360.iheart.com",
+      "url": "https://powertalk1360.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+      "published_at": "2027-01-02T07:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 13.4,
+        "short": 10.4,
+        "extended": 4.4
+      }
+    },
+    {
+      "id": "50da28ea0cb00344",
+      "name": "U . S . And Israel Launch Strikes Against Iran | Newstalk 1400 , 104 . 5 , and 105 . 9 WJMX",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "50da28ea0cb00344",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.543,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "newstalk1400online.iheart.com",
+      "url": "https://newstalk1400online.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+      "published_at": "2027-01-02T07:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 13.4,
+        "short": 10.4,
+        "extended": 4.4
+      }
+    },
+    {
+      "id": "1a4943b01bb8ae6a",
+      "name": "Chinese expert warns of wider regional fallout as US - Israeli strikes escalate Iran conflict",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "1a4943b01bb8ae6a",
+      "strength": 0.55,
+      "reliability": 0.56,
+      "freshness": 0.471,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "globaltimes.cn",
+      "url": "https://www.globaltimes.cn/page/202701/1377323.shtml",
+      "published_at": "2027-01-02T07:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 12.8,
+        "short": 10.0,
+        "extended": 4.2
+      }
+    },
+    {
+      "id": "d3137f0c0f3888e5",
+      "name": "Iran targets at least 7 countries in retaliation for renewed US - Israeli strikes",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "d3137f0c0f3888e5",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.505,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "aa.com.tr",
+      "url": "https://aa.com.tr/en/middle-east/iran-targets-at-least-7-countries-in-retaliation-for-renewed-us-israeli-strikes/4179189",
+      "published_at": "2027-01-02T07:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 12.4,
+        "short": 9.7,
+        "extended": 4.1
+      }
+    },
+    {
+      "id": "a3f16bdd9f6e475d",
+      "name": "WRAP - UP - US , Israel launch new wave of strikes on Iran as Trump vows prolonged military campaign",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "a3f16bdd9f6e475d",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.505,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "aa.com.tr",
+      "url": "https://aa.com.tr/en/life/wrap-up-us-israel-launch-new-wave-of-strikes-on-iran-as-trump-vows-prolonged-military-campaign/4178944",
+      "published_at": "2027-01-02T07:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 12.4,
+        "short": 9.7,
+        "extended": 4.1
+      }
+    },
+    {
+      "id": "ee7a052145645fa3",
+      "name": "Iran paying price for standing up to evil forces : Mehbooba Mufti expresses solidarity with Iran amid US - Israeli strikes",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "ee7a052145645fa3",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.505,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "russiaherald.com",
+      "url": "http://www.russiaherald.com/news/279538531/iran-paying-price-for-standing-up-to-evil-forces-mehbooba-mufti-expresses-solidarity-with-iran-amid-us-israeli-strikes",
+      "published_at": "2027-01-02T07:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 12.4,
+        "short": 9.7,
+        "extended": 4.1
+      }
+    },
+    {
+      "id": "a1993e0454f9c72a",
+      "name": "US , Israel Launch Major Offensive Against Iran",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "a1993e0454f9c72a",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.505,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "chimpreports.com",
+      "url": "https://chimpreports.com/us-israel-launch-major-offensive-against-iran/",
+      "published_at": "2027-01-02T07:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 12.4,
+        "short": 9.7,
+        "extended": 4.1
+      }
+    },
+    {
+      "id": "cb5e546c5d4478e5",
+      "name": "US , Israeli strikes rekindle Iran war",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "cb5e546c5d4478e5",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.471,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "omanobserver.om",
+      "url": "https://www.omanobserver.om/article/1201950/world/region/us-israeli-strikes-rekindle-iran-war",
+      "published_at": "2027-01-02T07:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 11.6,
+        "short": 9.1,
+        "extended": 3.8
+      }
+    },
+    {
+      "id": "5bbb31c4b4c5cc03",
+      "name": "Khamenei Bunker , Homes of Top Iranian Leaders Targeted in US - Israel Strikes",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "5bbb31c4b4c5cc03",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.471,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "asianage.com",
+      "url": "https://www.asianage.com/west-asia/khameneis-bunker-homes-of-top-iranian-leaders-targeted-in-us-israel-strikes-2019322",
+      "published_at": "2027-01-02T07:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 11.6,
+        "short": 9.1,
+        "extended": 3.8
+      }
+    },
+    {
+      "id": "7903ace84e511f68",
+      "name": "Iran Strikes Israel : US and Israel launch fresh attacks on Iran",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "7903ace84e511f68",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.471,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "el-balad.com",
+      "url": "https://www.el-balad.com/17082341",
+      "published_at": "2027-01-02T07:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 11.6,
+        "short": 9.1,
+        "extended": 3.8
+      }
+    },
+    {
+      "id": "d1c0ae60ebdd2835",
+      "name": "U . S . And Israel Launch Strikes Against Iran | Talk Radio 105 . 9",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "d1c0ae60ebdd2835",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.471,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "knrs.iheart.com",
+      "url": "https://knrs.iheart.com/content/2027-01-02-us-and-israel-launch-strikes-against-iran/",
+      "published_at": "2027-01-02T07:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 11.6,
+        "short": 9.1,
+        "extended": 3.8
+      }
+    },
+    {
+      "id": "41695ffa0d981a0b",
+      "name": "Israel claims hundreds of targets hit in Iran , releases strike footage",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "41695ffa0d981a0b",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.438,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/world/israel-claims-hundreds-of-targets-hit-in-iran-releases-strike-footage-article-14115261.html",
+      "published_at": "2027-01-02T06:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 10.8,
+        "short": 8.4,
+        "extended": 3.6
+      }
+    },
+    {
+      "id": "1723a598040e6507",
+      "name": "Mojtaba Khamenei , IRGC chief bunker and homes of Ghalibaf , senior Iranian leaders targeted in US - Israel strikes : Report",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "1723a598040e6507",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.438,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "middleeaststar.com",
+      "url": "http://www.middleeaststar.com/news/279538123/mojtaba-khamenei-irgc-chief-bunker-and-homes-of-ghalibaf-senior-iranian-leaders-targeted-in-us-israel-strikes-report",
+      "published_at": "2027-01-02T06:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 10.8,
+        "short": 8.4,
+        "extended": 3.6
+      }
+    },
+    {
+      "id": "6cb229811f7ada0d",
+      "name": "US , Israel launch heavy bombardment of Iran",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "6cb229811f7ada0d",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.438,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "thestar.com.my",
+      "url": "https://www.thestar.com.my/news/world/2027/01/02/us-israel-launch-heavy-bombardment-of-iran",
+      "published_at": "2027-01-02T06:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 10.8,
+        "short": 8.4,
+        "extended": 3.6
+      }
+    },
+    {
+      "id": "6fd83029d55281e7",
+      "name": "Iran attacks US , Israeli bases across Middle East",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "6fd83029d55281e7",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.408,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "samaa.tv",
+      "url": "https://www.samaa.tv/2087363244-iran-launches-retaliatory-attacks-on-us-israeli-bases-across-middle-east",
+      "published_at": "2027-01-02T06:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 10.1,
+        "short": 7.8,
+        "extended": 3.3
+      }
+    },
+    {
+      "id": "e4420fe4a7f6aaea",
+      "name": "Iran former chief nuclear negotiator killed in renewed U . S .- Israel strikes , regional tensions soar - Xinhua",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "e4420fe4a7f6aaea",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.408,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "english.news.cn",
+      "url": "https://english.news.cn/northamerica/20270102/0424472343a54bc793e652899ea77bcc/c.html",
+      "published_at": "2027-01-02T06:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 10.1,
+        "short": 7.8,
+        "extended": 3.3
+      }
+    },
+    {
+      "id": "e62e001d45c0cb7b",
+      "name": "US , Israel launch new attack on Iran",
+      "finding": "דיווח על כוונה, איום או פעולה ישירה הקשורים לישראל.",
+      "category": "direct_intent",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "e62e001d45c0cb7b",
+      "strength": 0.5,
+      "reliability": 0.56,
+      "freshness": 0.38,
+      "max_effect": {
+        "immediate": 88,
+        "short": 78,
+        "extended": 52
+      },
+      "relevance": {
+        "immediate": 1.0,
+        "short": 0.88,
+        "extended": 0.56
+      },
+      "source": "enca.com",
+      "url": "https://www.enca.com/news-top-stories/us-israel-launch-new-attack-iran",
+      "published_at": "2027-01-02T06:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 9.4,
+        "short": 7.3,
+        "extended": 3.1
+      }
+    },
+    {
+      "id": "d0a7e9deb800e494",
+      "name": "Iran anounces second phase of Operation Fajr , claims drone strikes on UAE Al Minhad air base",
       "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
       "category": "regional_escalation",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "c800857877611ea7",
-      "strength": 0.45,
+      "dependency_group": "d0a7e9deb800e494",
+      "strength": 0.48,
       "reliability": 0.56,
-      "freshness": 0.21,
+      "freshness": 0.626,
       "max_effect": {
         "immediate": 20,
         "short": 34,
@@ -94,28 +1272,244 @@ window.MAGEN_STATE = {
         "short": 0.76,
         "extended": 1.0
       },
-      "source": "gulfnews.com",
-      "url": "https://gulfnews.com/world/mena/trump-weighs-fresh-strikes-on-iran-as-tehran-warns-of-retaliation-what-is-driving-the-decision-1.500802775",
-      "published_at": "2027-01-01T21:15:00Z",
+      "source": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/world/iran-announces-second-phase-of-operation-fajr-claims-drone-strikes-on-uae-s-al-minhad-air-base-article-14115289.html",
+      "published_at": "2027-01-02T08:00:00Z",
       "active": true,
       "computed": {
-        "immediate": 0.4,
-        "short": 1.4,
-        "extended": 2.3
-      },
-      "carried_forward": true
+        "immediate": 1.3,
+        "short": 4.3,
+        "extended": 7.4
+      }
     },
     {
-      "id": "e09726820cc34bfa",
-      "name": "More Threats from Iran : Top Diplomat Says  Prepared for War  with U . S .",
+      "id": "70e8572077ccbfc7",
+      "name": "Iran strikes back as missiles target Gulf states",
       "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
       "category": "regional_escalation",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "e09726820cc34bfa",
+      "dependency_group": "70e8572077ccbfc7",
+      "strength": 0.48,
+      "reliability": 0.56,
+      "freshness": 0.626,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "mangalorean.com",
+      "url": "https://www.mangalorean.com/iran-strikes-back-as-missiles-target-gulf-states/",
+      "published_at": "2027-01-02T08:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.3,
+        "short": 4.3,
+        "extended": 7.4
+      }
+    },
+    {
+      "id": "5c19066e102f9af6",
+      "name": "US - Israeli Strikes Hit 27 Iranian Provinces as Tehran Retaliates Across Gulf and Israel in New War",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "5c19066e102f9af6",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.626,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "kyivpost.com",
+      "url": "https://www.kyivpost.com/post/94351",
+      "published_at": "2027-01-02T08:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.1,
+        "short": 3.6,
+        "extended": 6.2
+      }
+    },
+    {
+      "id": "ad3534d65d5bf952",
+      "name": "As US strikes Iran , White House claims Tehran assassination plot against Trump , senior officials",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "ad3534d65d5bf952",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.626,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "arabherald.com",
+      "url": "http://www.arabherald.com/news/279538326/as-us-strikes-iran-white-house-claims-tehran-assassination-plot-against-trump-senior-officials",
+      "published_at": "2027-01-02T08:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.1,
+        "short": 3.6,
+        "extended": 6.2
+      }
+    },
+    {
+      "id": "e0b442e310ab0f2f",
+      "name": "Iran bans oil tankers from docking at Gulf of Oman , Persian Gulf ; warns of strike",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "e0b442e310ab0f2f",
       "strength": 0.45,
       "reliability": 0.56,
-      "freshness": 0.21,
+      "freshness": 0.505,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/world/iran-bans-oil-tankers-from-docking-at-gulf-of-oman-persian-gulf-warns-of-strike-article-14115274.html",
+      "published_at": "2027-01-02T07:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 1.0,
+        "short": 3.3,
+        "extended": 5.6
+      }
+    },
+    {
+      "id": "3f7e401b6dc45ddf",
+      "name": "Iran Launches Retaliatory Strikes on US Bases as Middle East War Widens",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "3f7e401b6dc45ddf",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.505,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "chimpreports.com",
+      "url": "https://chimpreports.com/iran-launches-retaliatory-strikes-on-us-bases-as-middle-east-war-widens/",
+      "published_at": "2027-01-02T07:15:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.9,
+        "short": 2.9,
+        "extended": 5.0
+      }
+    },
+    {
+      "id": "16e21c7bd1cd90f7",
+      "name": "US Confirms  Mother of All Bomb Strike on Iranian Island ; Senior Officials Reportedly Killed in Separate Attacks",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "16e21c7bd1cd90f7",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.543,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "voanews.com",
+      "url": "https://www.voanews.com/a/us-confirms-mother-of-all-bombs-strike-on-iranian-island-senior-officials-reportedly-killed-in-separate-attacks/8243046.html",
+      "published_at": "2027-01-02T07:30:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.9,
+        "short": 3.1,
+        "extended": 5.4
+      }
+    },
+    {
+      "id": "a024d01ae9d76808",
+      "name": "Mojtaba Khamenei likely dead : Trump after renewed strikes on Iran",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "a024d01ae9d76808",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.471,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
+      },
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "ummid.com",
+      "url": "https://www.ummid.com/news/2027/1/2/mojtaba-khamenei-likely-dead-trump-after-renewed-strikes-on-iran.html",
+      "published_at": "2027-01-02T07:00:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.8,
+        "short": 2.7,
+        "extended": 4.6
+      }
+    },
+    {
+      "id": "f68cf597841b8228",
+      "name": "U . S . Drops  Mother of All Bomb on Iran for First Time Pickaxe Mountain Nuclear Site Reportedly Struck",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "f68cf597841b8228",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.471,
       "max_effect": {
         "immediate": 20,
         "short": 34,
@@ -127,27 +1521,26 @@ window.MAGEN_STATE = {
         "extended": 1.0
       },
       "source": "breitbart.com",
-      "url": "https://www.breitbart.com/national-security/2026/12/31/more-threats-iran-top-diplomat-says-prepared-war-with-u-s/",
-      "published_at": "2027-01-01T21:15:00Z",
+      "url": "https://www.breitbart.com/politics/2027/01/01/u-s-drops-mother-ofall-bombs-iran-first-time-pickaxe-mountain/",
+      "published_at": "2027-01-02T07:00:00Z",
       "active": true,
       "computed": {
-        "immediate": 0.4,
-        "short": 1.4,
-        "extended": 2.3
-      },
-      "carried_forward": true
+        "immediate": 0.8,
+        "short": 2.7,
+        "extended": 4.6
+      }
     },
     {
-      "id": "7ef0e18f819cc940",
-      "name": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
+      "id": "c12200d56343f9d8",
+      "name": "Iran military spokesperson says",
       "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
       "category": "regional_escalation",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "7ef0e18f819cc940",
+      "dependency_group": "c12200d56343f9d8",
       "strength": 0.4,
       "reliability": 0.56,
-      "freshness": 0.21,
+      "freshness": 0.438,
       "max_effect": {
         "immediate": 20,
         "short": 34,
@@ -158,28 +1551,27 @@ window.MAGEN_STATE = {
         "short": 0.76,
         "extended": 1.0
       },
-      "source": "theguardian.com",
-      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-      "published_at": "2027-01-01T21:15:00Z",
+      "source": "middleeaststar.com",
+      "url": "http://www.middleeaststar.com/news/279538089/iran-military-spokesperson-says-crushing-and-decisive-response-to-us-israeli-strikes-has-begun",
+      "published_at": "2027-01-02T06:45:00Z",
       "active": true,
       "computed": {
-        "immediate": 0.4,
-        "short": 1.2,
-        "extended": 2.1
-      },
-      "carried_forward": true
+        "immediate": 0.7,
+        "short": 2.5,
+        "extended": 4.3
+      }
     },
     {
-      "id": "44bc4da2392725a9",
-      "name": "Britain pulls staff out of Iran as Trump weighs renewed military strikes",
+      "id": "746260bae77394c0",
+      "name": "Live : 27 of Iran 31 provinces targeted in latest strikes",
       "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
       "category": "regional_escalation",
       "direction": "up",
       "evidence_type": "report",
-      "dependency_group": "44bc4da2392725a9",
+      "dependency_group": "746260bae77394c0",
       "strength": 0.4,
       "reliability": 0.56,
-      "freshness": 0.196,
+      "freshness": 0.408,
       "max_effect": {
         "immediate": 20,
         "short": 34,
@@ -190,25 +1582,49 @@ window.MAGEN_STATE = {
         "short": 0.76,
         "extended": 1.0
       },
-      "source": "israelnationalnews.com",
-      "url": "https://www.israelnationalnews.com/news/440218",
-      "published_at": "2027-01-01T21:00:00Z",
+      "source": "bdnews24.com",
+      "url": "https://bdnews24.com/world/s6szd2w00n",
+      "published_at": "2027-01-02T06:30:00Z",
       "active": true,
       "computed": {
-        "immediate": 0.3,
-        "short": 1.1,
-        "extended": 1.9
+        "immediate": 0.7,
+        "short": 2.4,
+        "extended": 4.0
+      }
+    },
+    {
+      "id": "a99124b60902b39d",
+      "name": "Iran strikes back at Israeli , US bases ; Indian Embassies in Tehran , Israel advise nationals to remain indoors",
+      "finding": "דיווח על הסלמה אזורית שעשויה להשפיע על חלון הסיכון.",
+      "category": "regional_escalation",
+      "direction": "up",
+      "evidence_type": "report",
+      "dependency_group": "a99124b60902b39d",
+      "strength": 0.4,
+      "reliability": 0.56,
+      "freshness": 0.438,
+      "max_effect": {
+        "immediate": 20,
+        "short": 34,
+        "extended": 44
       },
-      "carried_forward": true
+      "relevance": {
+        "immediate": 0.38,
+        "short": 0.76,
+        "extended": 1.0
+      },
+      "source": "news.webindia123.com",
+      "url": "https://news.webindia123.com/news/Articles/World/20270102/4539554.html",
+      "published_at": "2027-01-02T06:45:00Z",
+      "active": true,
+      "computed": {
+        "immediate": 0.7,
+        "short": 2.5,
+        "extended": 4.3
+      }
     }
   ],
   "history": [
-    {
-      "timestamp": "2026-08-15T05:47:08.034722Z",
-      "immediate": 2,
-      "short": 8,
-      "extended": 14
-    },
     {
       "timestamp": "2026-08-15T06:17:17.301878Z",
       "immediate": 2,
@@ -6250,17 +7666,23 @@ window.MAGEN_STATE = {
       "immediate": 1,
       "short": 4,
       "extended": 7
+    },
+    {
+      "timestamp": "2027-01-02T09:38:17.751962Z",
+      "immediate": 88,
+      "short": 74,
+      "extended": 45
     }
   ],
   "health": {
-    "pipeline": "degraded",
-    "message": "מקור האיסוף הזמני לא ענה; מוצגים אותות עדכניים מהעדכון האחרון.",
-    "last_success": "2027-01-01T22:08:41.486726Z",
+    "pipeline": "ok",
+    "message": "האיסוף הושלם והנתונים מוצגים.",
+    "last_success": "2027-01-02T09:38:17.751962Z",
     "sources": {
       "gdelt": {
-        "ok": false,
-        "error": "HTTP Error 429: Too Many Requests",
-        "carried_forward": 4
+        "ok": true,
+        "items": 150,
+        "relevant": 55
       },
       "manual": {
         "ok": true,
